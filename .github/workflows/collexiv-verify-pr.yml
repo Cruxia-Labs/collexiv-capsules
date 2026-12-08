@@ -1,0 +1,29 @@
+name: Collexiv Zero-Trust Capsule Verification (Gates C1-C6)
+
+on:
+  pull_request:
+    paths:
+      - "capsules/**"
+      - "collisions/**"
+      - "forensics/**"
+      - "repos/**"
+      - "studies/**"
+
+jobs:
+  cpu-gates-c1-c6:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install onesesh from PyPI
+        run: pip install onesesh
+      - name: Verify submitted .crux.tar.gz archives strictly offline (Gates C1-C6)
+        run: |
+          for f in $(git diff --name-only --diff-filter=AM origin/main...HEAD | grep -E '\.crux\.tar\.gz$' || true); do
+            echo "Auditing $f via Zero-Trust CPU Gates C1-C6..."
+            1sesh collexiv relay-verify "$f"
+          done

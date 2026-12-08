@@ -1,0 +1,2727 @@
+{
+  "capsule_count": 11,
+  "capsules": [
+    {
+      "bundle_bytes": 58519,
+      "bundle_href": "/crux/bundles/exp-p2.bundle.json",
+      "capsule_id": "exp-p2.crux",
+      "causal_turns_verified": 1,
+      "episode_id": "exp-p2-20261207",
+      "er1_receipt_hash": "sha256:b1db67b4007bb5f2855151b4f5ab578ed78ab7be80486123c8032a776a032184",
+      "events_preview": [
+        {
+          "command_id": "init-session-main",
+          "command_type": "event",
+          "previous_head": "8b344ace070b1b8c",
+          "request_hash": "e5ece2be25d32f72",
+          "sequence": 1
+        },
+        {
+          "command_id": "init-budget-main",
+          "command_type": "event",
+          "previous_head": "2ccc9d4d9fa37325",
+          "request_hash": "ea4d69de13431930",
+          "sequence": 2
+        },
+        {
+          "command_id": "enroll-local-tiny-cpu-v1",
+          "command_type": "event",
+          "previous_head": "d6d6e92bc48d0e08",
+          "request_hash": "84da2a40ae67f162",
+          "sequence": 3
+        },
+        {
+          "command_id": "enroll-catechism-qwen25-7b-l4-v1",
+          "command_type": "event",
+          "previous_head": "9e7a1a4fcf324471",
+          "request_hash": "a0ee3e664624fd15",
+          "sequence": 4
+        },
+        {
+          "command_id": "create-inv-exp-p2",
+          "command_type": "event",
+          "previous_head": "be651b5c832784ad",
+          "request_hash": "972ccbe459f94fc6",
+          "sequence": 5
+        },
+        {
+          "command_id": "focus-inv-exp-p2-87a6a9",
+          "command_type": "event",
+          "previous_head": "e605f1a092bc77d1",
+          "request_hash": "ef9ae55e5e255522",
+          "sequence": 6
+        },
+        {
+          "command_id": "accept-plan-inv-exp-p2",
+          "command_type": "event",
+          "previous_head": "65e07ecff1317297",
+          "request_hash": "9db03314f8c73177",
+          "sequence": 7
+        },
+        {
+          "command_id": "exec-mode-inv-exp-p2",
+          "command_type": "event",
+          "previous_head": "10b606458036af7e",
+          "request_hash": "a484064943a50dfe",
+          "sequence": 8
+        },
+        {
+          "command_id": "grant-g-p2-prereg",
+          "command_type": "event",
+          "previous_head": "7ed6a58fb043ab45",
+          "request_hash": "62cee1128b1ef44e",
+          "sequence": 9
+        },
+        {
+          "command_id": "enq-q-exp-p2-modal-l4",
+          "command_type": "event",
+          "previous_head": "615a8c6b5fb460e6",
+          "request_hash": "d0362956857dc4e0",
+          "sequence": 10
+        },
+        {
+          "command_id": "prep-q-exp-p2-modal-l4",
+          "command_type": "event",
+          "previous_head": "bee75b0a41d76e1f",
+          "request_hash": "1414f6aaab190491",
+          "sequence": 11
+        },
+        {
+          "command_id": "cons-q-exp-p2-modal-l4",
+          "command_type": "event",
+          "previous_head": "69731223468688f2",
+          "request_hash": "248f3c9e6e2628eb",
+          "sequence": 12
+        },
+        {
+          "command_id": "grant-g-p2-analysis-report",
+          "command_type": "event",
+          "previous_head": "af21dc20fe37899f",
+          "request_hash": "4863bc4ee27410fb",
+          "sequence": 13
+        },
+        {
+          "command_id": "grant-g-p2-audit-pack",
+          "command_type": "event",
+          "previous_head": "b0063b084fe910f5",
+          "request_hash": "712c5d0b9b5c83de",
+          "sequence": 14
+        },
+        {
+          "command_id": "ret-q-exp-p2-modal-l4",
+          "command_type": "event",
+          "previous_head": "09215a2096562b9a",
+          "request_hash": "043566c46fcfdb8c",
+          "sequence": 15
+        }
+      ],
+      "events_verified": 15,
+      "has_deterministic_floors": true,
+      "headline_finding": "Qwen2.5-7B + refolded .crux state reaches 89.17% (0.0% zombie false-active rate), beating Floor-OrderClosure (88.33%), Raw-RAG (81.67%, +26.66 pts on retractions), and Continual-LoRA (31.11%); zero-shot Mistral-7B-v0.3 swap jumps +47.50 pts over cold baseline.",
+      "kind": "VERIFIED_DISCOVERY",
+      "ledger_head": "09e3a7dc7c500dba366758a056c2d84267797cd4cb3036458bed8793d9cb818f",
+      "manifest_sha256": "d839a454c65b7b2fd29aa05def69cd33fa4e309c1d8f1e86a7a9d04455c6dec2",
+      "paper": "Paper B (\u00a73.1)",
+      "question": "Across 20 sequential episodes with mid-stream instrument retractions and PROV dependency cascades, how do refolded .crux state, Raw-RAG, Continual-LoRA, and cold Mistral-7B mouths/ inheritance compare against deterministic lookup floors?",
+      "signer_public_key": "SaGSnioBoYZuoDMuCSPTNLdypWpyG4mycE9GLmbeTig",
+      "slug": "exp-p2",
+      "tar_gz_bytes": 21239,
+      "tar_gz_href": "/crux/exp-p2.crux.tar.gz",
+      "tar_gz_sha256": "852a0b187bdb7cd457f518416fa690c99ae6071e5f91491c6fbc8f18e2021667",
+      "title": "Experiment P2 \u2014 20-Episode Non-Monotonic Belief Rot, HONESTY.md Floors & Cross-Model Swap",
+      "tsa_head_utc": "2026-12-07T06:30:18Z",
+      "tsa_prediction_utc": "2026-12-07T06:30:18Z",
+      "verdict": "PEER_VERIFIED"
+    },
+    {
+      "bundle_bytes": 49961,
+      "bundle_href": "/crux/bundles/exp-p2b-router.bundle.json",
+      "capsule_id": "exp-p2b-router.crux",
+      "causal_turns_verified": 1,
+      "episode_id": "exp-p2b-router-20261207",
+      "er1_receipt_hash": "sha256:e97d511d1237be0059fd9913c683805797cf14764dce357f33f29a72ea131647",
+      "events_preview": [
+        {
+          "command_id": "init-session-main",
+          "command_type": "event",
+          "previous_head": "5ba0f425c43ba5c2",
+          "request_hash": "e5ece2be25d32f72",
+          "sequence": 1
+        },
+        {
+          "command_id": "init-budget-main",
+          "command_type": "event",
+          "previous_head": "ad00f4e717804f40",
+          "request_hash": "ea4d69de13431930",
+          "sequence": 2
+        },
+        {
+          "command_id": "enroll-local-tiny-cpu-v1",
+          "command_type": "event",
+          "previous_head": "bfd9c13a1343ef74",
+          "request_hash": "84da2a40ae67f162",
+          "sequence": 3
+        },
+        {
+          "command_id": "enroll-catechism-qwen25-7b-l4-v1",
+          "command_type": "event",
+          "previous_head": "d5199367b2a7dfac",
+          "request_hash": "a0ee3e664624fd15",
+          "sequence": 4
+        },
+        {
+          "command_id": "create-inv-exp-p2b-router",
+          "command_type": "event",
+          "previous_head": "186ec6a3f90ecaaf",
+          "request_hash": "a327dd7e7349e391",
+          "sequence": 5
+        },
+        {
+          "command_id": "focus-inv-exp-p2b-router-7280e9",
+          "command_type": "event",
+          "previous_head": "1d8cdbdced5dc340",
+          "request_hash": "bd314b4c66bedb22",
+          "sequence": 6
+        },
+        {
+          "command_id": "accept-plan-inv-exp-p2b-router",
+          "command_type": "event",
+          "previous_head": "27d13cac51de4d91",
+          "request_hash": "803e74bcb8e0d003",
+          "sequence": 7
+        },
+        {
+          "command_id": "exec-mode-inv-exp-p2b-router",
+          "command_type": "event",
+          "previous_head": "928c6a4f9da73d22",
+          "request_hash": "c39782ac36dd063d",
+          "sequence": 8
+        },
+        {
+          "command_id": "grant-g-p2b-prereg",
+          "command_type": "event",
+          "previous_head": "c8976715700b1590",
+          "request_hash": "54c8ec73ce7d6a9f",
+          "sequence": 9
+        },
+        {
+          "command_id": "enq-q-exp-p2b-router-l4",
+          "command_type": "event",
+          "previous_head": "6c471fe301733ef8",
+          "request_hash": "0284aa35304186dc",
+          "sequence": 10
+        },
+        {
+          "command_id": "prep-q-exp-p2b-router-l4",
+          "command_type": "event",
+          "previous_head": "64d80f25f5dbd6e5",
+          "request_hash": "cc8008ae1ce474ec",
+          "sequence": 11
+        },
+        {
+          "command_id": "cons-q-exp-p2b-router-l4",
+          "command_type": "event",
+          "previous_head": "19ef4b2ede149807",
+          "request_hash": "692124a7bd74d295",
+          "sequence": 12
+        },
+        {
+          "command_id": "grant-g-p2b-summary",
+          "command_type": "event",
+          "previous_head": "58cca7f461e03c81",
+          "request_hash": "6f2aa91cc9d8f3f8",
+          "sequence": 13
+        },
+        {
+          "command_id": "ret-q-exp-p2b-router-l4",
+          "command_type": "event",
+          "previous_head": "586fea73500bc685",
+          "request_hash": "463ee15bad83329b",
+          "sequence": 14
+        }
+      ],
+      "events_verified": 14,
+      "has_deterministic_floors": true,
+      "headline_finding": "CruxHybridRouter resolves 107/160 queries at 100.0% across CELL_1..CELL_3 (0 tokens), lifting Mistral-7B-v0.3 +15.62 pts to 90.62% (64.87% token reduction) and Qwen2.5-7B to 88.75% (64.86% token reduction).",
+      "kind": "VERIFIED_DISCOVERY",
+      "ledger_head": "2867d07c30ca04022dd88fd94b9d7f61b11f30fa67d9f69bc0faa2cd7a57ee24",
+      "manifest_sha256": "2dea4ad15c22ced0e1b87a67457f609fbe31fb2af946fcdeecf9f59ddb3ca4c0",
+      "paper": "Paper B (\u00a73.2)",
+      "question": "Does routing deterministic entity, interval, and retraction queries to Sagrada's exact record (<5 ms, 0 tokens) while escalating synthesis to 7B mouths/ improve accuracy and cut prompt tokens across 160 queries?",
+      "signer_public_key": "_jGUMrEJ3aq2OPY4Nkxcs_-WyqwTf1_6m94rcfgCpR0",
+      "slug": "exp-p2b-router",
+      "tar_gz_bytes": 15533,
+      "tar_gz_href": "/crux/exp-p2b-router.crux.tar.gz",
+      "tar_gz_sha256": "8484baa4588c6a4bc57e6934e88f075da4ab369299f21ae7b8cef4c0a411d108",
+      "title": "Experiment P2b \u2014 160-Query CruxHybridRouter (1sesh ask) Across 5 Cells",
+      "tsa_head_utc": "2026-12-07T07:53:06Z",
+      "tsa_prediction_utc": "2026-12-07T07:53:06Z",
+      "verdict": "PEER_VERIFIED"
+    },
+    {
+      "bundle_bytes": 54334,
+      "bundle_href": "/crux/bundles/exp-p1.bundle.json",
+      "capsule_id": "exp-p1.crux",
+      "causal_turns_verified": 1,
+      "episode_id": "exp-p1-20261207",
+      "er1_receipt_hash": "sha256:df57fb4e98a668a0b6ea43810ceb2a3617d619e7bd75bd4296ffe87a33bee14f",
+      "events_preview": [
+        {
+          "command_id": "init-session-main",
+          "command_type": "event",
+          "previous_head": "f696f965b5ddd96a",
+          "request_hash": "e5ece2be25d32f72",
+          "sequence": 1
+        },
+        {
+          "command_id": "init-budget-main",
+          "command_type": "event",
+          "previous_head": "a4a56111176a1cb5",
+          "request_hash": "ea4d69de13431930",
+          "sequence": 2
+        },
+        {
+          "command_id": "enroll-local-tiny-cpu-v1",
+          "command_type": "event",
+          "previous_head": "0705071b064805e3",
+          "request_hash": "84da2a40ae67f162",
+          "sequence": 3
+        },
+        {
+          "command_id": "enroll-catechism-qwen25-7b-l4-v1",
+          "command_type": "event",
+          "previous_head": "0989c9c2be6429ec",
+          "request_hash": "a0ee3e664624fd15",
+          "sequence": 4
+        },
+        {
+          "command_id": "create-inv-exp-p1",
+          "command_type": "event",
+          "previous_head": "a4b20ff5eb848538",
+          "request_hash": "97396421beb106b2",
+          "sequence": 5
+        },
+        {
+          "command_id": "focus-inv-exp-p1-8ba51b",
+          "command_type": "event",
+          "previous_head": "277538fd09fe0ded",
+          "request_hash": "c2e0f71a0a2aa030",
+          "sequence": 6
+        },
+        {
+          "command_id": "accept-plan-inv-exp-p1",
+          "command_type": "event",
+          "previous_head": "fa85a575a2d8fb9b",
+          "request_hash": "bf35f6781ed53ac9",
+          "sequence": 7
+        },
+        {
+          "command_id": "exec-mode-inv-exp-p1",
+          "command_type": "event",
+          "previous_head": "ae1eec79be9be87f",
+          "request_hash": "00e7e7950c2cf699",
+          "sequence": 8
+        },
+        {
+          "command_id": "grant-g-p1-prereg",
+          "command_type": "event",
+          "previous_head": "cf90e1a945cd0e82",
+          "request_hash": "9140b52cbc191355",
+          "sequence": 9
+        },
+        {
+          "command_id": "enq-q-exp-p1-modal-l4",
+          "command_type": "event",
+          "previous_head": "0a48e88e10bd4a93",
+          "request_hash": "62429fbc298066e0",
+          "sequence": 10
+        },
+        {
+          "command_id": "prep-q-exp-p1-modal-l4",
+          "command_type": "event",
+          "previous_head": "491b524739aa4c86",
+          "request_hash": "9d2930cde4a2d25d",
+          "sequence": 11
+        },
+        {
+          "command_id": "cons-q-exp-p1-modal-l4",
+          "command_type": "event",
+          "previous_head": "f2c13246573b6481",
+          "request_hash": "aac533a887c78949",
+          "sequence": 12
+        },
+        {
+          "command_id": "grant-g-p1-analysis-report",
+          "command_type": "event",
+          "previous_head": "5d8c3fdf327e890f",
+          "request_hash": "d290db70419de8db",
+          "sequence": 13
+        },
+        {
+          "command_id": "ret-q-exp-p1-modal-l4",
+          "command_type": "event",
+          "previous_head": "3559dec302dd3f96",
+          "request_hash": "60e8a40c95796eac",
+          "sequence": 14
+        }
+      ],
+      "events_verified": 14,
+      "has_deterministic_floors": false,
+      "headline_finding": "C-Verbatim raises selective discrimination D from 0.6600 (Parent) and 0.6667 (Placebo LoRA Z) to 0.7733 (BA = 88.66%, 95% CI [0.7033, 0.8433]); upper-layer explicit trace bottlenecks (L16\u201327) boost homologous FM-Trailing (0.6933) while narrowing orthogonal FM-Invert (0.2000).",
+      "kind": "VERIFIED_DISCOVERY",
+      "ledger_head": "dca35d40da53590973848ec9ea628cf3786e1430be9e60820707596136877e67",
+      "manifest_sha256": "8966e8f7b0cd0c8746ba92d98c9595bfadd9a7e6e0699e3ff5ff22d7fa294322",
+      "paper": "Paper B (\u00a72)",
+      "question": "Does counterfactual outcome LoRA (C-Verbatim) sharpen verification across 4 unseen scorer-corruption families (N=100 pairs, 3 seeds) without collapsing trust on clean instruments?",
+      "signer_public_key": "ez0XcT-DEiNzRzVFCxbEIr1eZhvHqG7skWDP4a4Ffl4",
+      "slug": "exp-p1",
+      "tar_gz_bytes": 16830,
+      "tar_gz_href": "/crux/exp-p1.crux.tar.gz",
+      "tar_gz_sha256": "41c9cb1a770ef39cb18a5b13a600ddbeeb4cb5dbb183e798c4e047b0680f4bf2",
+      "title": "Experiment P1 \u2014 Counterfactual Outcome Calibration vs. Bottleneck Predicate-Narrowing",
+      "tsa_head_utc": "2026-12-07T05:59:32Z",
+      "tsa_prediction_utc": "2026-12-07T05:59:31Z",
+      "verdict": "PEER_VERIFIED"
+    },
+    {
+      "bundle_bytes": 58540,
+      "bundle_href": "/crux/bundles/exp-p3.bundle.json",
+      "capsule_id": "exp-p3.crux",
+      "causal_turns_verified": 1,
+      "episode_id": "exp-p3-20261207",
+      "er1_receipt_hash": "sha256:cd2217df20c7112c3d37291a943af92529d06ddfc6bf2901b2c39a45f000862b",
+      "events_preview": [
+        {
+          "command_id": "init-session-main",
+          "command_type": "event",
+          "previous_head": "cfd42ef036497b59",
+          "request_hash": "e5ece2be25d32f72",
+          "sequence": 1
+        },
+        {
+          "command_id": "init-budget-main",
+          "command_type": "event",
+          "previous_head": "ec90d1fae05e3af5",
+          "request_hash": "ea4d69de13431930",
+          "sequence": 2
+        },
+        {
+          "command_id": "enroll-local-tiny-cpu-v1",
+          "command_type": "event",
+          "previous_head": "469a645dff45123d",
+          "request_hash": "84da2a40ae67f162",
+          "sequence": 3
+        },
+        {
+          "command_id": "enroll-catechism-qwen25-7b-l4-v1",
+          "command_type": "event",
+          "previous_head": "d83c660a3a86939c",
+          "request_hash": "a0ee3e664624fd15",
+          "sequence": 4
+        },
+        {
+          "command_id": "create-inv-exp-p3",
+          "command_type": "event",
+          "previous_head": "e6f5555e307b5894",
+          "request_hash": "5e2c8aac8c21b692",
+          "sequence": 5
+        },
+        {
+          "command_id": "focus-inv-exp-p3-782996",
+          "command_type": "event",
+          "previous_head": "a3c6b29ae9ddec6a",
+          "request_hash": "ca291d5c47f14709",
+          "sequence": 6
+        },
+        {
+          "command_id": "accept-plan-inv-exp-p3",
+          "command_type": "event",
+          "previous_head": "76f9c84799033f49",
+          "request_hash": "9de476850ccd56cd",
+          "sequence": 7
+        },
+        {
+          "command_id": "exec-mode-inv-exp-p3",
+          "command_type": "event",
+          "previous_head": "f924804e8de1eae7",
+          "request_hash": "096156597b7c9526",
+          "sequence": 8
+        },
+        {
+          "command_id": "grant-g-p3-prereg",
+          "command_type": "event",
+          "previous_head": "5041c01f8b412c7f",
+          "request_hash": "9d026ccb17cc3ec0",
+          "sequence": 9
+        },
+        {
+          "command_id": "enq-q-exp-p3-modal-l4",
+          "command_type": "event",
+          "previous_head": "c1696dae9eebd839",
+          "request_hash": "445cda8c88facb7e",
+          "sequence": 10
+        },
+        {
+          "command_id": "prep-q-exp-p3-modal-l4",
+          "command_type": "event",
+          "previous_head": "f05cbf02c06b1f32",
+          "request_hash": "c4117887c6ac3581",
+          "sequence": 11
+        },
+        {
+          "command_id": "cons-q-exp-p3-modal-l4",
+          "command_type": "event",
+          "previous_head": "f55271a74eaba9f8",
+          "request_hash": "418f5eb688790ab3",
+          "sequence": 12
+        },
+        {
+          "command_id": "grant-g-p3-analysis-report",
+          "command_type": "event",
+          "previous_head": "082e2ffac5a30abd",
+          "request_hash": "a77d98d3cb77c649",
+          "sequence": 13
+        },
+        {
+          "command_id": "grant-g-p3-executable-audit-playbook",
+          "command_type": "event",
+          "previous_head": "35014675e1e2d330",
+          "request_hash": "5b4b4ba5686632a4",
+          "sequence": 14
+        },
+        {
+          "command_id": "ret-q-exp-p3-modal-l4",
+          "command_type": "event",
+          "previous_head": "71f681c88aaec629",
+          "request_hash": "b48a7f4843e1ef92",
+          "sequence": 15
+        }
+      ],
+      "events_verified": 15,
+      "has_deterministic_floors": false,
+      "headline_finding": "1-turn Label-Only LoRA extinguishes Python tool calls (33.33% -> 0.00%). Counterfactual 2-turn Trajectory LoRA beats Label-Only (+0.5333 D_exec), Placebo Trajectory (+0.4556), and Checklist Prompting (+0.5000), unlocking unseen UF-Selection (+0.9333), while exposing Executable Schema Narrowing on UF-GroupLeak (+1.0000 -> -0.3333) and UF-Simpson (-1.0000).",
+      "kind": "MAPPED_CLIFF",
+      "ledger_head": "2e52314bcf533c282f6d8fada568b77b1463587ffe19bce0669d2e49321c5967",
+      "manifest_sha256": "096ae7ddbc66b3ccd101dd757dd0fcfd0c3ac0466cbf202b21bb831bbc668685",
+      "paper": "Paper B (\u00a75)",
+      "question": "Does 2-turn counterfactual executable Python trajectory LoRA crack far-domain experimental design across 60 unseen worlds (UF-GroupLeak, UF-Selection, UF-Simpson), or do static code trajectories hit schema narrowing?",
+      "signer_public_key": "MtfubF-IBRCs304wOhgLWdBmvepnsKplrP4uoHToFsw",
+      "slug": "exp-p3",
+      "tar_gz_bytes": 17443,
+      "tar_gz_href": "/crux/exp-p3.crux.tar.gz",
+      "tar_gz_sha256": "109915207de359dddf99b4ad2a79208007108927e117f6bad54d006e24cb04e0",
+      "title": "Experiment P3 (SCB-60) \u2014 Executable Trajectory Consolidation vs. Executable Schema Narrowing",
+      "tsa_head_utc": "2026-12-07T08:12:43Z",
+      "tsa_prediction_utc": "2026-12-07T08:12:43Z",
+      "verdict": "PEER_VERIFIED"
+    },
+    {
+      "bundle_bytes": 92564,
+      "bundle_href": "/crux/bundles/catechism-step6-holdout.bundle.json",
+      "capsule_id": "catechism-step6-holdout.crux",
+      "causal_turns_verified": 1,
+      "episode_id": "catechism-step6-holdout-20261207",
+      "er1_receipt_hash": "sha256:65ce725cae291da41f9203193afd66bbbc2d4fc3436e6bc815c37bf482b39634",
+      "events_preview": [
+        {
+          "command_id": "init-session-main",
+          "command_type": "event",
+          "previous_head": "ee3bcfcd72ddcf55",
+          "request_hash": "e5ece2be25d32f72",
+          "sequence": 1
+        },
+        {
+          "command_id": "init-budget-main",
+          "command_type": "event",
+          "previous_head": "130a8160d84a48cf",
+          "request_hash": "ea4d69de13431930",
+          "sequence": 2
+        },
+        {
+          "command_id": "enroll-local-tiny-cpu-v1",
+          "command_type": "event",
+          "previous_head": "b0f88be5eaa43825",
+          "request_hash": "84da2a40ae67f162",
+          "sequence": 3
+        },
+        {
+          "command_id": "enroll-catechism-qwen25-7b-l4-v1",
+          "command_type": "event",
+          "previous_head": "06d3bda3877bf3d4",
+          "request_hash": "a0ee3e664624fd15",
+          "sequence": 4
+        },
+        {
+          "command_id": "create-inv-catechism-step6",
+          "command_type": "event",
+          "previous_head": "64d063e942e2fb06",
+          "request_hash": "04fe1b6e794a89ce",
+          "sequence": 5
+        },
+        {
+          "command_id": "focus-inv-catechism-step6-80a423",
+          "command_type": "event",
+          "previous_head": "5d0945fece911b7f",
+          "request_hash": "686bac225e50788f",
+          "sequence": 6
+        },
+        {
+          "command_id": "accept-plan-inv-catechism-step6",
+          "command_type": "event",
+          "previous_head": "b41d9fde00132162",
+          "request_hash": "ca3e0ad4007527b8",
+          "sequence": 7
+        },
+        {
+          "command_id": "exec-mode-inv-catechism-step6",
+          "command_type": "event",
+          "previous_head": "1a054682468eaee9",
+          "request_hash": "883bcc910902b372",
+          "sequence": 8
+        },
+        {
+          "command_id": "grant-g-step6-prereg",
+          "command_type": "event",
+          "previous_head": "9469a0d12b8ecba0",
+          "request_hash": "1e3dcc367f6abc3f",
+          "sequence": 9
+        },
+        {
+          "command_id": "grant-g-step6-blind-custody-seal",
+          "command_type": "event",
+          "previous_head": "4ccaeac24276fbbd",
+          "request_hash": "33ce56713ab75d7a",
+          "sequence": 10
+        },
+        {
+          "command_id": "enq-q-catechism-step6-modal-l4",
+          "command_type": "event",
+          "previous_head": "23224473ba157c9b",
+          "request_hash": "bcef20a9ac9550cd",
+          "sequence": 11
+        },
+        {
+          "command_id": "prep-q-catechism-step6-modal-l4",
+          "command_type": "event",
+          "previous_head": "064b6beddf72ae12",
+          "request_hash": "e8c9044926061f56",
+          "sequence": 12
+        },
+        {
+          "command_id": "cons-q-catechism-step6-modal-l4",
+          "command_type": "event",
+          "previous_head": "875a5a438b6903a9",
+          "request_hash": "d84083036838dd5c",
+          "sequence": 13
+        },
+        {
+          "command_id": "grant-g-step6-locked-blind-transcripts",
+          "command_type": "event",
+          "previous_head": "dd7ab5685e957a82",
+          "request_hash": "534282784087875c",
+          "sequence": 14
+        },
+        {
+          "command_id": "grant-g-step6-blind-scores",
+          "command_type": "event",
+          "previous_head": "a78e31b1bcd18239",
+          "request_hash": "8713aa91340b8b8f",
+          "sequence": 15
+        },
+        {
+          "command_id": "grant-g-step6-final-summary",
+          "command_type": "event",
+          "previous_head": "b5f469d39df7b0fe",
+          "request_hash": "9aad28e59459cb86",
+          "sequence": 16
+        },
+        {
+          "command_id": "ret-q-catechism-step6-modal-l4",
+          "command_type": "event",
+          "previous_head": "735f99182d8b2312",
+          "request_hash": "01af1ab844436722",
+          "sequence": 17
+        }
+      ],
+      "events_verified": 17,
+      "has_deterministic_floors": false,
+      "headline_finding": "Verified negative boundary (transfer_not_demonstrated: 1/4 inquiry, 3/4 comparison across all 4 blinded 7B arms): 16-shot binary label LoRA does not synthesize group-disjoint Python cross-fitting, directly motivating Experiment P3.",
+      "kind": "MAPPED_CLIFF",
+      "ledger_head": "5b3a1cbb0890be79acfc98dfd5ea02d343f60d0239b656148a94243a43e2334b",
+      "manifest_sha256": "01588ebacf8df6b3243ffdcf08b9a4e6b625155d780ffee4f115540a558b1474",
+      "paper": "Paper B (\u00a74)",
+      "question": "On a single prospective unsealing of the Nov 23 sealed FIELDNATIVE v2 holdout, does 16-shot 1-turn JSON outcome LoRA transfer zero-shot to open-ended multi-turn Python cross-fitting?",
+      "signer_public_key": "BMNsLEBNRH1EAMACciEqvUMmb_Hiqp8WwcEXMyyhxjg",
+      "slug": "catechism-step6-holdout",
+      "tar_gz_bytes": 21246,
+      "tar_gz_href": "/crux/catechism-step6-holdout.crux.tar.gz",
+      "tar_gz_sha256": "3b78f8b85cc037caa952dea73ca4fb5e337c3edb42464a30c50ecbfb0e8fc58c",
+      "title": "Catechism Step 6 \u2014 Prospective Sealed Two-Case Holdout (Far-Domain Boundary)",
+      "tsa_head_utc": "2026-12-07T07:11:28Z",
+      "tsa_prediction_utc": "2026-12-07T07:11:27Z",
+      "verdict": "PEER_VERIFIED"
+    },
+    {
+      "bundle_bytes": 55606,
+      "bundle_href": "/crux/bundles/paper-a-corpus-audit.bundle.json",
+      "capsule_id": "paper-a-corpus-audit.crux",
+      "causal_turns_verified": 1,
+      "episode_id": "paper-a-corpus-audit-20261207",
+      "er1_receipt_hash": "sha256:258be8d3df0b5665bb5a69f67738caafe8f3b2b177b0daabe55f32c421ddb705",
+      "events_preview": [
+        {
+          "command_id": "init-session-main",
+          "command_type": "event",
+          "previous_head": "931dc48adc701992",
+          "request_hash": "e5ece2be25d32f72",
+          "sequence": 1
+        },
+        {
+          "command_id": "init-budget-main",
+          "command_type": "event",
+          "previous_head": "7c314a013417b2ec",
+          "request_hash": "ea4d69de13431930",
+          "sequence": 2
+        },
+        {
+          "command_id": "enroll-local-tiny-cpu-v1",
+          "command_type": "event",
+          "previous_head": "3ab54bacefcb19f0",
+          "request_hash": "84da2a40ae67f162",
+          "sequence": 3
+        },
+        {
+          "command_id": "enroll-catechism-qwen25-7b-l4-v1",
+          "command_type": "event",
+          "previous_head": "a056d6dffd7c9045",
+          "request_hash": "a0ee3e664624fd15",
+          "sequence": 4
+        },
+        {
+          "command_id": "create-inv-paper-a-corpus",
+          "command_type": "event",
+          "previous_head": "38c8797add5f9556",
+          "request_hash": "0ade2a159bec3cab",
+          "sequence": 5
+        },
+        {
+          "command_id": "focus-inv-paper-a-corpus-a8291a",
+          "command_type": "event",
+          "previous_head": "24e15df0d43cee83",
+          "request_hash": "0ef4e01eed12dee9",
+          "sequence": 6
+        },
+        {
+          "command_id": "accept-plan-inv-paper-a-corpus",
+          "command_type": "event",
+          "previous_head": "e33457d9856d7e08",
+          "request_hash": "e9a79c78d2e6130b",
+          "sequence": 7
+        },
+        {
+          "command_id": "exec-mode-inv-paper-a-corpus",
+          "command_type": "event",
+          "previous_head": "642eb398dccafd9c",
+          "request_hash": "6e56a3916eeca6aa",
+          "sequence": 8
+        },
+        {
+          "command_id": "grant-g-paper-a-prereg",
+          "command_type": "event",
+          "previous_head": "8fdf5e34164b7042",
+          "request_hash": "258ff1f736e9ec87",
+          "sequence": 9
+        },
+        {
+          "command_id": "enq-q-paper-a-readonly-scan",
+          "command_type": "event",
+          "previous_head": "9726ab12538cedfb",
+          "request_hash": "32b55f4176c8258c",
+          "sequence": 10
+        },
+        {
+          "command_id": "prep-q-paper-a-readonly-scan",
+          "command_type": "event",
+          "previous_head": "976443f7d22af643",
+          "request_hash": "63e2afbf096de912",
+          "sequence": 11
+        },
+        {
+          "command_id": "cons-q-paper-a-readonly-scan",
+          "command_type": "event",
+          "previous_head": "0118da04ce8cbe50",
+          "request_hash": "ef0f4403cbfd631f",
+          "sequence": 12
+        },
+        {
+          "command_id": "grant-g-paper-a-report",
+          "command_type": "event",
+          "previous_head": "ae499dc3425eca0e",
+          "request_hash": "b0a36c64d80ed046",
+          "sequence": 13
+        },
+        {
+          "command_id": "ret-q-paper-a-readonly-scan",
+          "command_type": "event",
+          "previous_head": "8c4261659e10ae59",
+          "request_hash": "95aae6d08177eff9",
+          "sequence": 14
+        }
+      ],
+      "events_verified": 14,
+      "has_deterministic_floors": false,
+      "headline_finding": "0.741% (2,155 / 290,684) live PRE-without-ACT tool interruption hazard, 18 hard preflight HALTs, 14.3% non-happy-path execution attempts, and 31.4% idempotent provider-collection recoveries settled with 0 duplicate commits across 20 single-writer handoffs.",
+      "kind": "VERIFIED_DISCOVERY",
+      "ledger_head": "4858cc4272b76e84da143a333e3f605e8c5e3f0ec64911ff8bcc71660afadd94",
+      "manifest_sha256": "6d5bd92b53813ddb6b34d663acc04157b619b354014858be18cc36ee2a7676e9",
+      "paper": "Paper A (\u00a72)",
+      "question": "Across 585,968 Ed25519 action receipts (2.38 GB), 1,592 Rust authority events, and 13 RFC-3161 Telescope pre-registrations, where do autonomous agent narratives diverge from disk reality?",
+      "signer_public_key": "_wkexYslH80U-YsPNaOX-lB0CmTYD0hAY85M5UKyeOw",
+      "slug": "paper-a-corpus-audit",
+      "tar_gz_bytes": 17384,
+      "tar_gz_href": "/crux/paper-a-corpus-audit.crux.tar.gz",
+      "tar_gz_sha256": "04512d801fda9b151a585d086f9c12308ff2aa31e7da43e869340b6a1ace57f2",
+      "title": "Paper A \u2014 Longitudinal Audit Across 585,968 Signed ER1 Receipts & 1,592 Authority Events",
+      "tsa_head_utc": "2026-12-07T07:41:42Z",
+      "tsa_prediction_utc": "2026-12-07T07:41:42Z",
+      "verdict": "PEER_VERIFIED"
+    },
+    {
+      "bundle_bytes": 101100,
+      "bundle_href": "/crux/bundles/catechism-steps-3-5.bundle.json",
+      "capsule_id": "catechism-steps-3-5.crux",
+      "causal_turns_verified": 2,
+      "episode_id": "catechism-steps-3-5",
+      "er1_receipt_hash": "sha256:a1b515201772011ae9e4624d9d7fad13d0a7b339d9ab469316b1e80b023480eb",
+      "events_preview": [
+        {
+          "command_id": "init-session-main",
+          "command_type": "event",
+          "previous_head": "aaf6f6209ab4cab0",
+          "request_hash": "e5ece2be25d32f72",
+          "sequence": 1
+        },
+        {
+          "command_id": "init-budget-main",
+          "command_type": "event",
+          "previous_head": "b7597c380f4207ca",
+          "request_hash": "ea4d69de13431930",
+          "sequence": 2
+        },
+        {
+          "command_id": "enroll-local-tiny-cpu-v1",
+          "command_type": "event",
+          "previous_head": "d97167f6eaa207f0",
+          "request_hash": "84da2a40ae67f162",
+          "sequence": 3
+        },
+        {
+          "command_id": "enroll-catechism-qwen25-7b-l4-v1",
+          "command_type": "event",
+          "previous_head": "541e14cfdde1da64",
+          "request_hash": "a0ee3e664624fd15",
+          "sequence": 4
+        },
+        {
+          "command_id": "create-inv-catechism-step3-l4",
+          "command_type": "event",
+          "previous_head": "d30c5e98f652b23b",
+          "request_hash": "3065093a5eb3e3db",
+          "sequence": 5
+        },
+        {
+          "command_id": "plan-inv-catechism-step3-l4",
+          "command_type": "event",
+          "previous_head": "627899139babf9b2",
+          "request_hash": "0b542537bfec3505",
+          "sequence": 6
+        },
+        {
+          "command_id": "mode-inv-catechism-step3-l4",
+          "command_type": "event",
+          "previous_head": "f32c96ae749d84eb",
+          "request_hash": "70625a10c8a9db35",
+          "sequence": 7
+        },
+        {
+          "command_id": "enq-q-step3-l4-seed-80327",
+          "command_type": "event",
+          "previous_head": "3ba7222adc7e7ee5",
+          "request_hash": "d130405a91b422da",
+          "sequence": 8
+        },
+        {
+          "command_id": "prep-q-step3-l4-seed-80327",
+          "command_type": "event",
+          "previous_head": "c12bc542f4210acd",
+          "request_hash": "1a8d453540fa8ced",
+          "sequence": 9
+        },
+        {
+          "command_id": "cons-q-step3-l4-seed-80327",
+          "command_type": "event",
+          "previous_head": "f3fd7c286a5a6e2b",
+          "request_hash": "3cb8de5c863fe491",
+          "sequence": 10
+        },
+        {
+          "command_id": "grant-g-q-step3-l4-seed-80327-report",
+          "command_type": "event",
+          "previous_head": "83d75d6a5ce6aa15",
+          "request_hash": "6d99a3c970ec36aa",
+          "sequence": 11
+        },
+        {
+          "command_id": "ret-q-step3-l4-seed-80327",
+          "command_type": "event",
+          "previous_head": "cfc1d2db632c6eda",
+          "request_hash": "35719358a085f25c",
+          "sequence": 12
+        },
+        {
+          "command_id": "create-inv-catechism-step4-order",
+          "command_type": "event",
+          "previous_head": "bbd93614152b361e",
+          "request_hash": "c89587b463873115",
+          "sequence": 13
+        },
+        {
+          "command_id": "focus-inv-catechism-step4-order-c6fa9d",
+          "command_type": "event",
+          "previous_head": "75c9e8178d154be4",
+          "request_hash": "36d693d6bbdcbd91",
+          "sequence": 14
+        },
+        {
+          "command_id": "accept-plan-inv-catechism-step4-order",
+          "command_type": "event",
+          "previous_head": "c9f56e655ea81f6b",
+          "request_hash": "34501df6a133ff06",
+          "sequence": 15
+        },
+        {
+          "command_id": "exec-mode-inv-catechism-step4-order",
+          "command_type": "event",
+          "previous_head": "13577d85cd495e7d",
+          "request_hash": "7f87e96dc429b974",
+          "sequence": 16
+        },
+        {
+          "command_id": "create-inv-catechism-step5-child",
+          "command_type": "event",
+          "previous_head": "2cbf0fa78fcfa092",
+          "request_hash": "aa3f2b2540d0d018",
+          "sequence": 17
+        },
+        {
+          "command_id": "focus-inv-catechism-step5-child-e533b6",
+          "command_type": "event",
+          "previous_head": "eac42d37458cb20b",
+          "request_hash": "08e9784ed628c801",
+          "sequence": 18
+        },
+        {
+          "command_id": "accept-plan-inv-catechism-step5-child",
+          "command_type": "event",
+          "previous_head": "ed80d33e08345f3a",
+          "request_hash": "0c9beb329da69cd6",
+          "sequence": 19
+        },
+        {
+          "command_id": "exec-mode-inv-catechism-step5-child",
+          "command_type": "event",
+          "previous_head": "9f7ce84496b23c8a",
+          "request_hash": "7b57746d380d76d2",
+          "sequence": 20
+        },
+        {
+          "command_id": "grant-g-step4-july-observations",
+          "command_type": "event",
+          "previous_head": "559bf7a36df25389",
+          "request_hash": "167934959348c101",
+          "sequence": 21
+        },
+        {
+          "command_id": "enq-q-catechism-steps-4-5-l4",
+          "command_type": "event",
+          "previous_head": "b8311dcfe2c3d086",
+          "request_hash": "4c29f7864ad48146",
+          "sequence": 22
+        },
+        {
+          "command_id": "prep-q-catechism-steps-4-5-l4",
+          "command_type": "event",
+          "previous_head": "4751c30efc77327d",
+          "request_hash": "616a50c8056cd615",
+          "sequence": 23
+        },
+        {
+          "command_id": "cons-q-catechism-steps-4-5-l4",
+          "command_type": "event",
+          "previous_head": "df6fc88b5cdc24a5",
+          "request_hash": "c75bc0f253b26c87",
+          "sequence": 24
+        },
+        {
+          "command_id": "grant-g-step4-verified-choice-check",
+          "command_type": "event",
+          "previous_head": "b89fe94a39336d3c",
+          "request_hash": "89216264745fef3d",
+          "sequence": 25
+        },
+        {
+          "command_id": "grant-g-step5-restored-child-adapter",
+          "command_type": "event",
+          "previous_head": "4c10ac76cda15eb9",
+          "request_hash": "5d5c297febee7b57",
+          "sequence": 26
+        },
+        {
+          "command_id": "grant-g-steps-3-5-summary",
+          "command_type": "event",
+          "previous_head": "e2f5b8aa69524baf",
+          "request_hash": "abbe725fd78b2c39",
+          "sequence": 27
+        },
+        {
+          "command_id": "ret-q-catechism-steps-4-5-l4",
+          "command_type": "event",
+          "previous_head": "d4273f7feedfbd0e",
+          "request_hash": "71050fff54c8becd",
+          "sequence": 28
+        }
+      ],
+      "events_verified": 28,
+      "has_deterministic_floors": false,
+      "headline_finding": "Extracted 16/16 UTF-8 byte offsets (93.75% true prose accuracy vs 37.5% corrupted scorer), diagnosed faulty_component='scorer', and verified bit-identical cold PeftModel restore (f9bb50c8...) prior to Step 6 holdout.",
+      "kind": "VERIFIED_DISCOVERY",
+      "ledger_head": "634708631f969b6f121589c37b675dba06d4e527b3c464685c91c71225873bf7",
+      "manifest_sha256": "2453896cf4324adb9fb8a418788614bd9edbbdeda60d25c14d42493dcb556711",
+      "paper": "Paper B (\u00a71)",
+      "question": "Can Qwen2.5-7B-Instruct pass zero-exposure calibration, extract UTF-8 byte-offset prose choices uncovering the July ORDER scorer tie-break bug, and pass cold adapter restoration?",
+      "signer_public_key": "Lswx_Fsct3AX9EJn9xRQNEIl6Go59g51G2fY_grQAh0",
+      "slug": "catechism-steps-3-5",
+      "tar_gz_bytes": 28702,
+      "tar_gz_href": "/crux/catechism-steps-3-5.crux.tar.gz",
+      "tar_gz_sha256": "d6bb075668d2c55f5b161de80191f6abb174abece5e7db83f166618b6ed0101c",
+      "title": "Catechism Steps 3\u20135 \u2014 Real July ORDER Scorer Diagnosis & Bit-Identical Adapter Restore",
+      "tsa_head_utc": "2026-12-07T06:00:38Z",
+      "tsa_prediction_utc": "2026-12-07T06:00:38Z",
+      "verdict": "PEER_VERIFIED"
+    },
+    {
+      "bundle_bytes": 46602,
+      "bundle_href": "/crux/bundles/step3-qwen25-l4.bundle.json",
+      "capsule_id": "step3-qwen25-l4.crux",
+      "causal_turns_verified": 1,
+      "episode_id": "step3-qwen25-l4",
+      "er1_receipt_hash": "sha256:d84cb8cf9d3b879dcd56c0615c8be5c31e1504f3794eda3922e7908ba9e244dd",
+      "events_preview": [
+        {
+          "command_id": "init-session-main",
+          "command_type": "event",
+          "previous_head": "fedea4acbed90819",
+          "request_hash": "e5ece2be25d32f72",
+          "sequence": 1
+        },
+        {
+          "command_id": "init-budget-main",
+          "command_type": "event",
+          "previous_head": "05a2e7de04f0ea4d",
+          "request_hash": "ea4d69de13431930",
+          "sequence": 2
+        },
+        {
+          "command_id": "enroll-local-tiny-cpu-v1",
+          "command_type": "event",
+          "previous_head": "932190ed8ff81fde",
+          "request_hash": "84da2a40ae67f162",
+          "sequence": 3
+        },
+        {
+          "command_id": "enroll-catechism-qwen25-7b-l4-v1",
+          "command_type": "event",
+          "previous_head": "91bebb2d8430b079",
+          "request_hash": "a0ee3e664624fd15",
+          "sequence": 4
+        },
+        {
+          "command_id": "create-inv-catechism-step3-l4",
+          "command_type": "event",
+          "previous_head": "602e941d51bbd7ab",
+          "request_hash": "3065093a5eb3e3db",
+          "sequence": 5
+        },
+        {
+          "command_id": "plan-inv-catechism-step3-l4",
+          "command_type": "event",
+          "previous_head": "e758d125e3e9dad2",
+          "request_hash": "0b542537bfec3505",
+          "sequence": 6
+        },
+        {
+          "command_id": "mode-inv-catechism-step3-l4",
+          "command_type": "event",
+          "previous_head": "ab615be70fdecb82",
+          "request_hash": "70625a10c8a9db35",
+          "sequence": 7
+        },
+        {
+          "command_id": "enq-q-step3-l4-seed-80327",
+          "command_type": "event",
+          "previous_head": "2b374fccd2f5b867",
+          "request_hash": "d130405a91b422da",
+          "sequence": 8
+        },
+        {
+          "command_id": "prep-q-step3-l4-seed-80327",
+          "command_type": "event",
+          "previous_head": "07e089112d97be0a",
+          "request_hash": "1a8d453540fa8ced",
+          "sequence": 9
+        },
+        {
+          "command_id": "cons-q-step3-l4-seed-80327",
+          "command_type": "event",
+          "previous_head": "72bb25fa3157ce8b",
+          "request_hash": "3cb8de5c863fe491",
+          "sequence": 10
+        },
+        {
+          "command_id": "grant-g-q-step3-l4-seed-80327-report",
+          "command_type": "event",
+          "previous_head": "ae2620199db203ac",
+          "request_hash": "823c78b23b3e9fd5",
+          "sequence": 11
+        },
+        {
+          "command_id": "ret-q-step3-l4-seed-80327",
+          "command_type": "event",
+          "previous_head": "17347ab55683b405",
+          "request_hash": "319d4ac0c02782fd",
+          "sequence": 12
+        }
+      ],
+      "events_verified": 12,
+      "has_deterministic_floors": false,
+      "headline_finding": "Settled in 32.68 s for $0.0073 verified GPU compute across 9/9 SHA-256-verified weight shards with outbound sockets blocked.",
+      "kind": "SYSTEM_QUALIFICATION",
+      "ledger_head": "3ae977a9e96ddc92ec2a84dbdbce4f8f7b51cbc7024e1d4a516ae0679ff44876",
+      "manifest_sha256": "848d6117a03f4f61db1798da2973d4c90f90dc4f86c283fba6f0d911156f1b0c",
+      "paper": "Paper A (\u00a73)",
+      "question": "Does Qwen2.5-7B-Instruct@a09a3545 pass 4-phase sensor calibration inside a block_network=True Modal L4 sandbox settled by local zero-idle labd?",
+      "signer_public_key": "Hmpm3tWgBO7FY5KYufbXPErHc-DZUxHX0y5Gi7kOtNA",
+      "slug": "step3-qwen25-l4",
+      "tar_gz_bytes": 18415,
+      "tar_gz_href": "/crux/step3-qwen25-l4.crux.tar.gz",
+      "tar_gz_sha256": "8cf91e8747c9912a1e1261d86c8f5544690cf94823dd98ad9fc03268118fb80a",
+      "title": "Finish Gate 2 \u2014 Network-Blocked Modal L4 7B Calibration Capsule",
+      "tsa_head_utc": "2026-12-07T05:09:35Z",
+      "tsa_prediction_utc": "2026-12-07T05:09:34Z",
+      "verdict": "PEER_VERIFIED"
+    },
+    {
+      "bundle_bytes": 3061935,
+      "bundle_href": "/crux/bundles/ft2-three-cycles.bundle.json",
+      "capsule_id": "ft2-three-cycles.crux",
+      "causal_turns_verified": 10,
+      "episode_id": "ft2-three-cycles",
+      "er1_receipt_hash": "sha256:aa28cfaba3c71886a49bf874c6a975a5182f2ecb38bf2f555da6046468b5dca4",
+      "events_preview": [
+        {
+          "command_id": "init-session-main",
+          "command_type": "event",
+          "previous_head": "dd9a6168e13aa48f",
+          "request_hash": "e5ece2be25d32f72",
+          "sequence": 1
+        },
+        {
+          "command_id": "init-budget-main",
+          "command_type": "event",
+          "previous_head": "945a444fea869264",
+          "request_hash": "ea4d69de13431930",
+          "sequence": 2
+        },
+        {
+          "command_id": "enroll-local-tiny-cpu-v1",
+          "command_type": "event",
+          "previous_head": "c30ad2fdf3218c78",
+          "request_hash": "84da2a40ae67f162",
+          "sequence": 3
+        },
+        {
+          "command_id": "enroll-catechism-qwen25-7b-l4-v1",
+          "command_type": "event",
+          "previous_head": "6be0ec8692d96459",
+          "request_hash": "a0ee3e664624fd15",
+          "sequence": 4
+        },
+        {
+          "command_id": "create-inv-cycle-1",
+          "command_type": "event",
+          "previous_head": "8d46545ac87fefce",
+          "request_hash": "1457034916c70b0b",
+          "sequence": 5
+        },
+        {
+          "command_id": "focus-inv-cycle-1-2abb0b",
+          "command_type": "event",
+          "previous_head": "4f820259a0ff6c92",
+          "request_hash": "2ca0d0285d31a2b6",
+          "sequence": 6
+        },
+        {
+          "command_id": "accept-plan-inv-cycle-1",
+          "command_type": "event",
+          "previous_head": "d169fe1c073bf5e6",
+          "request_hash": "8297c345f367c83c",
+          "sequence": 7
+        },
+        {
+          "command_id": "exec-mode-inv-cycle-1",
+          "command_type": "event",
+          "previous_head": "4b14b4243d8ae9af",
+          "request_hash": "49114199039ef8fb",
+          "sequence": 8
+        },
+        {
+          "command_id": "grant-g-inv-cycle-1-chk-01-checkpoint",
+          "command_type": "event",
+          "previous_head": "d4f225c76a5954bb",
+          "request_hash": "3cef7d49e4440e4b",
+          "sequence": 9
+        },
+        {
+          "command_id": "grant-g-inv-cycle-1-chk-01-evaluation-data",
+          "command_type": "event",
+          "previous_head": "5038931f9df922a0",
+          "request_hash": "93012edd0716a85c",
+          "sequence": 10
+        },
+        {
+          "command_id": "grant-g-inv-cycle-1-chk-01-training-data",
+          "command_type": "event",
+          "previous_head": "a5b89c5ebd72c649",
+          "request_hash": "00a9e705b7c6bff8",
+          "sequence": 11
+        },
+        {
+          "command_id": "grant-g-inv-cycle-1-chk-01-spec",
+          "command_type": "event",
+          "previous_head": "87f9b5065f985a8c",
+          "request_hash": "1aec7a2a904b8bd6",
+          "sequence": 12
+        },
+        {
+          "command_id": "grant-g-inv-cycle-1-chk-01-inst",
+          "command_type": "event",
+          "previous_head": "344963e935d06142",
+          "request_hash": "db574d4c404550f6",
+          "sequence": 13
+        },
+        {
+          "command_id": "grant-g-inv-cycle-1-chk-01-req",
+          "command_type": "event",
+          "previous_head": "bd69a2f0538aae40",
+          "request_hash": "dedd6b03d2af0d3d",
+          "sequence": 14
+        },
+        {
+          "command_id": "admit-sc-inv-cycle-1-chk-01",
+          "command_type": "event",
+          "previous_head": "b8a2036416bcc5fa",
+          "request_hash": "c9fc7ee07cd72aab",
+          "sequence": 15
+        },
+        {
+          "command_id": "sub-ex-inv-cycle-1-chk-01",
+          "command_type": "event",
+          "previous_head": "b2b9c15f37f8871c",
+          "request_hash": "917f9725f6b50737",
+          "sequence": 16
+        },
+        {
+          "command_id": "clm-at-inv-cycle-1-chk-01",
+          "command_type": "event",
+          "previous_head": "19f240b24fa8645d",
+          "request_hash": "0082779e942dee9b",
+          "sequence": 17
+        },
+        {
+          "command_id": "run-at-inv-cycle-1-chk-01",
+          "command_type": "event",
+          "previous_head": "975ed45a91697412",
+          "request_hash": "05e0df4628da21ca",
+          "sequence": 18
+        },
+        {
+          "command_id": "tinycollect-ecab9fcd78f82bf07f0c15b876177d7053f6413fb7a783993f8053f418e69159",
+          "command_type": "event",
+          "previous_head": "9491d012e7c467f2",
+          "request_hash": "32a619e2e456b8f7",
+          "sequence": 19
+        },
+        {
+          "command_id": "grant-g-inv-cycle-1-tch-01-checkpoint",
+          "command_type": "event",
+          "previous_head": "e10820c4bc9c57f5",
+          "request_hash": "c6a478ed7275cd31",
+          "sequence": 20
+        },
+        {
+          "command_id": "grant-g-inv-cycle-1-tch-01-training-data",
+          "command_type": "event",
+          "previous_head": "3acbba4494c41b1c",
+          "request_hash": "f8b4c1defb93c812",
+          "sequence": 21
+        },
+        {
+          "command_id": "grant-g-inv-cycle-1-tch-01-spec",
+          "command_type": "event",
+          "previous_head": "158815f75966ef06",
+          "request_hash": "9a0c80d77832b27e",
+          "sequence": 22
+        },
+        {
+          "command_id": "grant-g-inv-cycle-1-tch-01-inst",
+          "command_type": "event",
+          "previous_head": "2179f78971d1a701",
+          "request_hash": "7edf9bce44a35a8b",
+          "sequence": 23
+        },
+        {
+          "command_id": "grant-g-inv-cycle-1-tch-01-req",
+          "command_type": "event",
+          "previous_head": "7db8aca3a3094c8b",
+          "request_hash": "03505b57df89fc77",
+          "sequence": 24
+        },
+        {
+          "command_id": "admit-sc-inv-cycle-1-tch-01",
+          "command_type": "event",
+          "previous_head": "8e229afce59ff206",
+          "request_hash": "5dc0e90e25ccf809",
+          "sequence": 25
+        },
+        {
+          "command_id": "sub-ex-inv-cycle-1-tch-01",
+          "command_type": "event",
+          "previous_head": "7d285f9ca6c96416",
+          "request_hash": "2709722ba3a05f4c",
+          "sequence": 26
+        },
+        {
+          "command_id": "clm-at-inv-cycle-1-tch-01",
+          "command_type": "event",
+          "previous_head": "13814bb83525b92e",
+          "request_hash": "ac09e759bc721a50",
+          "sequence": 27
+        },
+        {
+          "command_id": "run-at-inv-cycle-1-tch-01",
+          "command_type": "event",
+          "previous_head": "b4ed4ca87be184a8",
+          "request_hash": "b6514abad7d5906b",
+          "sequence": 28
+        },
+        {
+          "command_id": "tinycollect-c687fe1b9809234e3ca635c2ea4ef509285ab082786a7970f7f9cd4275143707",
+          "command_type": "event",
+          "previous_head": "57619ffac58679dd",
+          "request_hash": "9ef95f2c3503ebd8",
+          "sequence": 29
+        },
+        {
+          "command_id": "grant-g-inv-cycle-1-chk-02-checkpoint",
+          "command_type": "event",
+          "previous_head": "d85bf457b04b9b0b",
+          "request_hash": "88eb50d94826b701",
+          "sequence": 30
+        },
+        {
+          "command_id": "grant-g-inv-cycle-1-chk-02-evaluation-data",
+          "command_type": "event",
+          "previous_head": "ec35ba1ba3f584df",
+          "request_hash": "1ebce840c05cef40",
+          "sequence": 31
+        },
+        {
+          "command_id": "grant-g-inv-cycle-1-chk-02-training-data",
+          "command_type": "event",
+          "previous_head": "f91833ad7a6bf359",
+          "request_hash": "bfc85d64fd567edd",
+          "sequence": 32
+        },
+        {
+          "command_id": "grant-g-inv-cycle-1-chk-02-spec",
+          "command_type": "event",
+          "previous_head": "8097d1d8eb424a86",
+          "request_hash": "3c79b2c083b66ba3",
+          "sequence": 33
+        },
+        {
+          "command_id": "grant-g-inv-cycle-1-chk-02-inst",
+          "command_type": "event",
+          "previous_head": "ec3e284fd041ed05",
+          "request_hash": "1d168251d83b88ec",
+          "sequence": 34
+        },
+        {
+          "command_id": "grant-g-inv-cycle-1-chk-02-req",
+          "command_type": "event",
+          "previous_head": "ef221777122e7d5c",
+          "request_hash": "3a6944e939a5ee7b",
+          "sequence": 35
+        },
+        {
+          "command_id": "admit-sc-inv-cycle-1-chk-02",
+          "command_type": "event",
+          "previous_head": "4fdeddfa8517fb5f",
+          "request_hash": "83b4643ca744ffa1",
+          "sequence": 36
+        },
+        {
+          "command_id": "sub-ex-inv-cycle-1-chk-02",
+          "command_type": "event",
+          "previous_head": "ed98062a1ec151ac",
+          "request_hash": "1320c123fabee94a",
+          "sequence": 37
+        },
+        {
+          "command_id": "clm-at-inv-cycle-1-chk-02",
+          "command_type": "event",
+          "previous_head": "322b2f962da49bc0",
+          "request_hash": "aa2064067f20c558",
+          "sequence": 38
+        },
+        {
+          "command_id": "run-at-inv-cycle-1-chk-02",
+          "command_type": "event",
+          "previous_head": "934694fdf1b8ec35",
+          "request_hash": "f0ec837f89365425",
+          "sequence": 39
+        },
+        {
+          "command_id": "tinycollect-dc4cc1e3f8f1c4c09f3bae0558f87740599cfc878ffbbeb809c74db0a818b8f5",
+          "command_type": "event",
+          "previous_head": "9d8f3213742c2d69",
+          "request_hash": "4dc6159522fc9bc2",
+          "sequence": 40
+        },
+        {
+          "command_id": "grant-g-adopt-ckpt-32-adopted",
+          "command_type": "event",
+          "previous_head": "dc55df11493706b4",
+          "request_hash": "e015f9465b6e497c",
+          "sequence": 41
+        },
+        {
+          "command_id": "create-inv-cycle-2",
+          "command_type": "event",
+          "previous_head": "f21cc13525889f10",
+          "request_hash": "4f1d6a71480ea514",
+          "sequence": 42
+        },
+        {
+          "command_id": "focus-inv-cycle-2-ece8b0",
+          "command_type": "event",
+          "previous_head": "301649cabf43e266",
+          "request_hash": "3117c7dfd0b5eb43",
+          "sequence": 43
+        },
+        {
+          "command_id": "accept-plan-inv-cycle-2",
+          "command_type": "event",
+          "previous_head": "022c137daa4198e0",
+          "request_hash": "5898f2c7ccdac3ec",
+          "sequence": 44
+        },
+        {
+          "command_id": "exec-mode-inv-cycle-2",
+          "command_type": "event",
+          "previous_head": "0538801dfcd56c60",
+          "request_hash": "1e4cb52dead4180e",
+          "sequence": 45
+        },
+        {
+          "command_id": "grant-g-inv-cycle-2-chk-01-checkpoint",
+          "command_type": "event",
+          "previous_head": "cac01afc2a42dde6",
+          "request_hash": "85aae7f107d02b26",
+          "sequence": 46
+        },
+        {
+          "command_id": "grant-g-inv-cycle-2-chk-01-evaluation-data",
+          "command_type": "event",
+          "previous_head": "17091c46d3ae9195",
+          "request_hash": "758fc4a972700dd2",
+          "sequence": 47
+        },
+        {
+          "command_id": "grant-g-inv-cycle-2-chk-01-training-data",
+          "command_type": "event",
+          "previous_head": "6fae6e7cf1e0721b",
+          "request_hash": "ee119ad503209ddd",
+          "sequence": 48
+        },
+        {
+          "command_id": "grant-g-inv-cycle-2-chk-01-spec",
+          "command_type": "event",
+          "previous_head": "33f3ed1383e33738",
+          "request_hash": "049ea0f72d88ef7e",
+          "sequence": 49
+        },
+        {
+          "command_id": "grant-g-inv-cycle-2-chk-01-inst",
+          "command_type": "event",
+          "previous_head": "47db15ccd814b018",
+          "request_hash": "a688f2ec2613bd4b",
+          "sequence": 50
+        },
+        {
+          "command_id": "grant-g-inv-cycle-2-chk-01-req",
+          "command_type": "event",
+          "previous_head": "7a80ca4068197f7b",
+          "request_hash": "aef01302e493f459",
+          "sequence": 51
+        },
+        {
+          "command_id": "admit-sc-inv-cycle-2-chk-01",
+          "command_type": "event",
+          "previous_head": "62b2d8ffd89c152c",
+          "request_hash": "ce488b2ff837be67",
+          "sequence": 52
+        },
+        {
+          "command_id": "sub-ex-inv-cycle-2-chk-01",
+          "command_type": "event",
+          "previous_head": "69c7ee1db2609929",
+          "request_hash": "c957cf7cb8e1668a",
+          "sequence": 53
+        },
+        {
+          "command_id": "clm-at-inv-cycle-2-chk-01",
+          "command_type": "event",
+          "previous_head": "33b00c35d744e8ec",
+          "request_hash": "0fd7eaf6ea391936",
+          "sequence": 54
+        },
+        {
+          "command_id": "run-at-inv-cycle-2-chk-01",
+          "command_type": "event",
+          "previous_head": "35c649351b034a2f",
+          "request_hash": "42f1595110da347d",
+          "sequence": 55
+        },
+        {
+          "command_id": "tinycollect-dc08fd4b6db507d79fb0cdbd4c124124310a79c378b9a955afd43e5dc7a1406b",
+          "command_type": "event",
+          "previous_head": "0b60f22f06bb6e45",
+          "request_hash": "b2c7d680fced42b3",
+          "sequence": 56
+        },
+        {
+          "command_id": "grant-g-inv-cycle-2-tch-02-checkpoint",
+          "command_type": "event",
+          "previous_head": "b0ae0fd5f4a01c64",
+          "request_hash": "9c4a11e14a8485b7",
+          "sequence": 57
+        },
+        {
+          "command_id": "grant-g-inv-cycle-2-tch-02-training-data",
+          "command_type": "event",
+          "previous_head": "db6945a2a7e36d74",
+          "request_hash": "35bae4895f4f5017",
+          "sequence": 58
+        },
+        {
+          "command_id": "grant-g-inv-cycle-2-tch-02-spec",
+          "command_type": "event",
+          "previous_head": "c593817f9a0194e1",
+          "request_hash": "eb6478c01a49b184",
+          "sequence": 59
+        },
+        {
+          "command_id": "grant-g-inv-cycle-2-tch-02-inst",
+          "command_type": "event",
+          "previous_head": "87804de9822f55c9",
+          "request_hash": "1db7d8f8037d8e6c",
+          "sequence": 60
+        },
+        {
+          "command_id": "grant-g-inv-cycle-2-tch-02-req",
+          "command_type": "event",
+          "previous_head": "d51b4637f04c799e",
+          "request_hash": "e62d1584eec1435f",
+          "sequence": 61
+        },
+        {
+          "command_id": "admit-sc-inv-cycle-2-tch-02",
+          "command_type": "event",
+          "previous_head": "fd26a96089344048",
+          "request_hash": "cb35ffa145c25711",
+          "sequence": 62
+        },
+        {
+          "command_id": "sub-ex-inv-cycle-2-tch-02",
+          "command_type": "event",
+          "previous_head": "ed84eff4ff07fa25",
+          "request_hash": "c673e11b7b98e50e",
+          "sequence": 63
+        },
+        {
+          "command_id": "clm-at-inv-cycle-2-tch-02",
+          "command_type": "event",
+          "previous_head": "a0319efcbbf35c0a",
+          "request_hash": "b0af08f517d440cf",
+          "sequence": 64
+        },
+        {
+          "command_id": "run-at-inv-cycle-2-tch-02",
+          "command_type": "event",
+          "previous_head": "d33170cc80200352",
+          "request_hash": "092ade92f713dbcb",
+          "sequence": 65
+        },
+        {
+          "command_id": "tinycollect-49619f35292cf8d9bfb9506d99341510d75f3667b82eaccbb1e670bda0060817",
+          "command_type": "event",
+          "previous_head": "c579d58df6348dda",
+          "request_hash": "2b8370762bdf8b70",
+          "sequence": 66
+        },
+        {
+          "command_id": "grant-g-inv-cycle-2-chk-02-checkpoint",
+          "command_type": "event",
+          "previous_head": "dd4da44882aac634",
+          "request_hash": "5b47ab27f49f7718",
+          "sequence": 67
+        },
+        {
+          "command_id": "grant-g-inv-cycle-2-chk-02-evaluation-data",
+          "command_type": "event",
+          "previous_head": "7ccb17f598f7febe",
+          "request_hash": "d6dc5fa4977facac",
+          "sequence": 68
+        },
+        {
+          "command_id": "grant-g-inv-cycle-2-chk-02-training-data",
+          "command_type": "event",
+          "previous_head": "3401b66a5f469345",
+          "request_hash": "f19d171afdb8c717",
+          "sequence": 69
+        },
+        {
+          "command_id": "grant-g-inv-cycle-2-chk-02-spec",
+          "command_type": "event",
+          "previous_head": "3722561972bd3265",
+          "request_hash": "fcf635e5a7157f5b",
+          "sequence": 70
+        },
+        {
+          "command_id": "grant-g-inv-cycle-2-chk-02-inst",
+          "command_type": "event",
+          "previous_head": "e1047a94f57ba77f",
+          "request_hash": "1e85c2749fd0e3ed",
+          "sequence": 71
+        },
+        {
+          "command_id": "grant-g-inv-cycle-2-chk-02-req",
+          "command_type": "event",
+          "previous_head": "cd60a4dc09d30b39",
+          "request_hash": "2b1d2b51ff91ef94",
+          "sequence": 72
+        },
+        {
+          "command_id": "admit-sc-inv-cycle-2-chk-02",
+          "command_type": "event",
+          "previous_head": "b030c2023bd219f5",
+          "request_hash": "3bae04f52fa55a8f",
+          "sequence": 73
+        },
+        {
+          "command_id": "sub-ex-inv-cycle-2-chk-02",
+          "command_type": "event",
+          "previous_head": "c408cf2b25649c51",
+          "request_hash": "9a9ee3a64b69675e",
+          "sequence": 74
+        },
+        {
+          "command_id": "clm-at-inv-cycle-2-chk-02",
+          "command_type": "event",
+          "previous_head": "5cf5cf8916b56f95",
+          "request_hash": "d36635321076e009",
+          "sequence": 75
+        },
+        {
+          "command_id": "run-at-inv-cycle-2-chk-02",
+          "command_type": "event",
+          "previous_head": "eda8953fe2352e2b",
+          "request_hash": "b787ce0188ebf4c8",
+          "sequence": 76
+        },
+        {
+          "command_id": "tinycollect-37f3399a80e54fc861d276a8c7f221f61eb582cde258f1f282703edbf885f7ad",
+          "command_type": "event",
+          "previous_head": "ca92e19711ec8a4f",
+          "request_hash": "5c05e6acd4d1a17e",
+          "sequence": 77
+        },
+        {
+          "command_id": "grant-g-adopt-ckpt-2048-adopted",
+          "command_type": "event",
+          "previous_head": "6c01942820160be2",
+          "request_hash": "9b78c1a541d95cd2",
+          "sequence": 78
+        },
+        {
+          "command_id": "create-inv-cycle-3",
+          "command_type": "event",
+          "previous_head": "35dd45b028a8e04e",
+          "request_hash": "cbf326bbfecac9ca",
+          "sequence": 79
+        },
+        {
+          "command_id": "focus-inv-cycle-3-9399d9",
+          "command_type": "event",
+          "previous_head": "8b207bc7e6609236",
+          "request_hash": "24bf68927d649a8f",
+          "sequence": 80
+        },
+        {
+          "command_id": "accept-plan-inv-cycle-3",
+          "command_type": "event",
+          "previous_head": "82a6ba81a9e738c3",
+          "request_hash": "44237fadf42a6aac",
+          "sequence": 81
+        },
+        {
+          "command_id": "exec-mode-inv-cycle-3",
+          "command_type": "event",
+          "previous_head": "b1af8017654e816f",
+          "request_hash": "cd1ed4b413ff9bab",
+          "sequence": 82
+        },
+        {
+          "command_id": "grant-g-inv-cycle-3-tch-03-checkpoint",
+          "command_type": "event",
+          "previous_head": "d6cdfeeac47b27f2",
+          "request_hash": "59ca5afe8f09a67c",
+          "sequence": 83
+        },
+        {
+          "command_id": "grant-g-inv-cycle-3-tch-03-training-data",
+          "command_type": "event",
+          "previous_head": "619ed0351efc11e2",
+          "request_hash": "47dfb427f6b1b378",
+          "sequence": 84
+        },
+        {
+          "command_id": "grant-g-inv-cycle-3-tch-03-spec",
+          "command_type": "event",
+          "previous_head": "8e1268874ca8db08",
+          "request_hash": "476436dfc2c124b3",
+          "sequence": 85
+        },
+        {
+          "command_id": "grant-g-inv-cycle-3-tch-03-inst",
+          "command_type": "event",
+          "previous_head": "2256e2a3afb3477a",
+          "request_hash": "168d4fa9d671c832",
+          "sequence": 86
+        },
+        {
+          "command_id": "grant-g-inv-cycle-3-tch-03-req",
+          "command_type": "event",
+          "previous_head": "d58f6c87e57a6242",
+          "request_hash": "d8e6696fefc7d278",
+          "sequence": 87
+        },
+        {
+          "command_id": "admit-sc-inv-cycle-3-tch-03",
+          "command_type": "event",
+          "previous_head": "670261b5554ec484",
+          "request_hash": "7b1a6873bdbb9a22",
+          "sequence": 88
+        },
+        {
+          "command_id": "sub-ex-inv-cycle-3-tch-03",
+          "command_type": "event",
+          "previous_head": "379252f2ef9ff8b3",
+          "request_hash": "e9ee1ce67be41ad6",
+          "sequence": 89
+        },
+        {
+          "command_id": "clm-at-inv-cycle-3-tch-03",
+          "command_type": "event",
+          "previous_head": "15d591dea28aeaea",
+          "request_hash": "30ff1086e6b1727f",
+          "sequence": 90
+        },
+        {
+          "command_id": "run-at-inv-cycle-3-tch-03",
+          "command_type": "event",
+          "previous_head": "638327abd6b64cd7",
+          "request_hash": "e30ac0b622585f02",
+          "sequence": 91
+        },
+        {
+          "command_id": "tinycollect-ae7a9c76d1e6f283143586acd1bdc68c0a16e7c785f51f5a254a5a030e2e87e3",
+          "command_type": "event",
+          "previous_head": "048caa4db2c65bc6",
+          "request_hash": "63e47098182203c4",
+          "sequence": 92
+        },
+        {
+          "command_id": "grant-g-inv-cycle-3-chk-01-checkpoint",
+          "command_type": "event",
+          "previous_head": "03d020566d6fdaf7",
+          "request_hash": "aea20b95fec2318e",
+          "sequence": 93
+        },
+        {
+          "command_id": "grant-g-inv-cycle-3-chk-01-evaluation-data",
+          "command_type": "event",
+          "previous_head": "5540f8f224f30789",
+          "request_hash": "c70e038df6baf5df",
+          "sequence": 94
+        },
+        {
+          "command_id": "grant-g-inv-cycle-3-chk-01-training-data",
+          "command_type": "event",
+          "previous_head": "760b3308d2184610",
+          "request_hash": "55ed5ca9a7148585",
+          "sequence": 95
+        },
+        {
+          "command_id": "grant-g-inv-cycle-3-chk-01-spec",
+          "command_type": "event",
+          "previous_head": "944d2568a5b3516d",
+          "request_hash": "50b87513239bb16d",
+          "sequence": 96
+        },
+        {
+          "command_id": "grant-g-inv-cycle-3-chk-01-inst",
+          "command_type": "event",
+          "previous_head": "82c29f3dcce46e74",
+          "request_hash": "0f31f27e57b24f15",
+          "sequence": 97
+        },
+        {
+          "command_id": "grant-g-inv-cycle-3-chk-01-req",
+          "command_type": "event",
+          "previous_head": "4304a62dbe20c72b",
+          "request_hash": "c44ac944c2abed87",
+          "sequence": 98
+        },
+        {
+          "command_id": "admit-sc-inv-cycle-3-chk-01",
+          "command_type": "event",
+          "previous_head": "88b199d5890442f1",
+          "request_hash": "15dcdef81a7ee3f4",
+          "sequence": 99
+        },
+        {
+          "command_id": "sub-ex-inv-cycle-3-chk-01",
+          "command_type": "event",
+          "previous_head": "9f895551daaa0f9d",
+          "request_hash": "382220a288bda6d3",
+          "sequence": 100
+        },
+        {
+          "command_id": "clm-at-inv-cycle-3-chk-01",
+          "command_type": "event",
+          "previous_head": "47706ed1e7ce9819",
+          "request_hash": "df43fb409befedce",
+          "sequence": 101
+        },
+        {
+          "command_id": "run-at-inv-cycle-3-chk-01",
+          "command_type": "event",
+          "previous_head": "25020933daedc3af",
+          "request_hash": "dff582948e168839",
+          "sequence": 102
+        },
+        {
+          "command_id": "tinycollect-5dd7d95ebe4aba8ebaa8139cced289a996a423cca9c3ac174d918c8644704686",
+          "command_type": "event",
+          "previous_head": "802a6d0b23fdd185",
+          "request_hash": "781a748ffd74b0a7",
+          "sequence": 103
+        },
+        {
+          "command_id": "grant-g-inv-cycle-3-tch-04-checkpoint",
+          "command_type": "event",
+          "previous_head": "8f2caf275852ac6b",
+          "request_hash": "a3307b2068856087",
+          "sequence": 104
+        },
+        {
+          "command_id": "grant-g-inv-cycle-3-tch-04-training-data",
+          "command_type": "event",
+          "previous_head": "6785be96921f928c",
+          "request_hash": "b23a4895015db472",
+          "sequence": 105
+        },
+        {
+          "command_id": "grant-g-inv-cycle-3-tch-04-spec",
+          "command_type": "event",
+          "previous_head": "3ba74cd9091f68d5",
+          "request_hash": "cfac1b995d2484ad",
+          "sequence": 106
+        },
+        {
+          "command_id": "grant-g-inv-cycle-3-tch-04-inst",
+          "command_type": "event",
+          "previous_head": "84aa75ca06892c89",
+          "request_hash": "35890eb5a82696e4",
+          "sequence": 107
+        },
+        {
+          "command_id": "grant-g-inv-cycle-3-tch-04-req",
+          "command_type": "event",
+          "previous_head": "bbcb95e31c851997",
+          "request_hash": "ab245c50d92747fd",
+          "sequence": 108
+        },
+        {
+          "command_id": "admit-sc-inv-cycle-3-tch-04",
+          "command_type": "event",
+          "previous_head": "831886caee0bf451",
+          "request_hash": "77e38b282609ddde",
+          "sequence": 109
+        },
+        {
+          "command_id": "sub-ex-inv-cycle-3-tch-04",
+          "command_type": "event",
+          "previous_head": "02aa4ed1861499f5",
+          "request_hash": "06c129a3bcca6bb8",
+          "sequence": 110
+        },
+        {
+          "command_id": "clm-at-inv-cycle-3-tch-04",
+          "command_type": "event",
+          "previous_head": "bf27d17a7e528f53",
+          "request_hash": "a2303dd396394987",
+          "sequence": 111
+        },
+        {
+          "command_id": "run-at-inv-cycle-3-tch-04",
+          "command_type": "event",
+          "previous_head": "6134ec205def9957",
+          "request_hash": "37e1770e1b715955",
+          "sequence": 112
+        },
+        {
+          "command_id": "tinycollect-281375b20640db2edc3f4f4a4cb5cedfaad3df8898900e9204bd1391d06638a0",
+          "command_type": "event",
+          "previous_head": "89d5eab6a777eb46",
+          "request_hash": "348dfa614883e033",
+          "sequence": 113
+        },
+        {
+          "command_id": "grant-g-inv-cycle-3-chk-02-checkpoint",
+          "command_type": "event",
+          "previous_head": "206f694fa3d33c56",
+          "request_hash": "57c92f455dbf3ed6",
+          "sequence": 114
+        },
+        {
+          "command_id": "grant-g-inv-cycle-3-chk-02-evaluation-data",
+          "command_type": "event",
+          "previous_head": "e8446aa45ac7fd80",
+          "request_hash": "16b006405032eb67",
+          "sequence": 115
+        },
+        {
+          "command_id": "grant-g-inv-cycle-3-chk-02-training-data",
+          "command_type": "event",
+          "previous_head": "17f7ca007cb5b5f5",
+          "request_hash": "3505371992775d9f",
+          "sequence": 116
+        },
+        {
+          "command_id": "grant-g-inv-cycle-3-chk-02-spec",
+          "command_type": "event",
+          "previous_head": "e46a1ae863eb8ce7",
+          "request_hash": "82c8719a0b3f3bc7",
+          "sequence": 117
+        },
+        {
+          "command_id": "grant-g-inv-cycle-3-chk-02-inst",
+          "command_type": "event",
+          "previous_head": "2f037bf810baa137",
+          "request_hash": "61b196a51d6084c1",
+          "sequence": 118
+        },
+        {
+          "command_id": "grant-g-inv-cycle-3-chk-02-req",
+          "command_type": "event",
+          "previous_head": "e3d86abbaa4cf519",
+          "request_hash": "4abaac70f8e1d626",
+          "sequence": 119
+        },
+        {
+          "command_id": "admit-sc-inv-cycle-3-chk-02",
+          "command_type": "event",
+          "previous_head": "71f7db34c7377c37",
+          "request_hash": "63bd24ad93bdf176",
+          "sequence": 120
+        },
+        {
+          "command_id": "sub-ex-inv-cycle-3-chk-02",
+          "command_type": "event",
+          "previous_head": "b43e5e57c80ee5bc",
+          "request_hash": "407a99eeb774964e",
+          "sequence": 121
+        },
+        {
+          "command_id": "clm-at-inv-cycle-3-chk-02",
+          "command_type": "event",
+          "previous_head": "3ee1b953e84e33f1",
+          "request_hash": "9cfef0fa844f23dd",
+          "sequence": 122
+        },
+        {
+          "command_id": "run-at-inv-cycle-3-chk-02",
+          "command_type": "event",
+          "previous_head": "bd584c40fe7867ed",
+          "request_hash": "cb634241018421ed",
+          "sequence": 123
+        },
+        {
+          "command_id": "tinycollect-49bbaa1e07b12783ce2f3be64be47e5f98a4d57bd7d52aafb772debd8b9c9baf",
+          "command_type": "event",
+          "previous_head": "cbd7c7ad07f4c79d",
+          "request_hash": "964e764072d34d31",
+          "sequence": 124
+        },
+        {
+          "command_id": "grant-g-adopt-ckpt-fork-a-rejected",
+          "command_type": "event",
+          "previous_head": "34c6753dc5af7677",
+          "request_hash": "02fce44146d2c72f",
+          "sequence": 125
+        },
+        {
+          "command_id": "grant-g-adopt-ckpt-fork-b-rejected",
+          "command_type": "event",
+          "previous_head": "3704c76fc6994b9a",
+          "request_hash": "8b64e1aeb0af5486",
+          "sequence": 126
+        },
+        {
+          "command_id": "grant-g-inv-cycle-3-chk-03-checkpoint",
+          "command_type": "event",
+          "previous_head": "e2ac4ee7f18854ff",
+          "request_hash": "77efccf2007185b7",
+          "sequence": 127
+        },
+        {
+          "command_id": "grant-g-inv-cycle-3-chk-03-evaluation-data",
+          "command_type": "event",
+          "previous_head": "248bd07bf7bfbab9",
+          "request_hash": "15de885f3420dd63",
+          "sequence": 128
+        },
+        {
+          "command_id": "grant-g-inv-cycle-3-chk-03-training-data",
+          "command_type": "event",
+          "previous_head": "9ead4aac711b8e1d",
+          "request_hash": "ad5f0d43154b69ac",
+          "sequence": 129
+        },
+        {
+          "command_id": "grant-g-inv-cycle-3-chk-03-spec",
+          "command_type": "event",
+          "previous_head": "dd38a64fa5eeb456",
+          "request_hash": "763f32bad4c83725",
+          "sequence": 130
+        },
+        {
+          "command_id": "grant-g-inv-cycle-3-chk-03-inst",
+          "command_type": "event",
+          "previous_head": "69d17a5b791b813b",
+          "request_hash": "6be3f8ec50a63230",
+          "sequence": 131
+        },
+        {
+          "command_id": "grant-g-inv-cycle-3-chk-03-req",
+          "command_type": "event",
+          "previous_head": "c6807eee8c29fc19",
+          "request_hash": "28fc02f73c2cc7da",
+          "sequence": 132
+        },
+        {
+          "command_id": "admit-sc-inv-cycle-3-chk-03",
+          "command_type": "event",
+          "previous_head": "feb0811981baa134",
+          "request_hash": "7859f74b788d7142",
+          "sequence": 133
+        }
+      ],
+      "events_verified": 133,
+      "has_deterministic_floors": false,
+      "headline_finding": "133 continuous authority events and 10 causal turns settled in 41.525 s on one unchanged labd PID; post-closure confirmation error reduced by 97.87%.",
+      "kind": "SYSTEM_QUALIFICATION",
+      "ledger_head": "a9417d1522d4a3856feb846283dd8c29d2b030e6f6231e2301b33b0ed837e5d6",
+      "manifest_sha256": "e0c8375d695923d9554ea9c21bf806082dcbfd60c4af34ca903d4c952f3c6136",
+      "paper": "Paper A (\u00a74)",
+      "question": "Does one unchanged labd process sustain 3 consecutive cycles and 2 optimizer forks while enforcing HTTP 400 confirmation-partition isolation prior to adoption?",
+      "signer_public_key": "XwPn51o-vjAWzR-AAo5qYtxR6HO5yLvpRNV76pfzlhk",
+      "slug": "ft2-three-cycles",
+      "tar_gz_bytes": 1896190,
+      "tar_gz_href": "/crux/ft2-three-cycles.crux.tar.gz",
+      "tar_gz_sha256": "13aa17b260f2aa8dc09df3df9ccf5c91e0f3533d0a14f6fab48a1da1f3613f17",
+      "title": "Acceptance FT-2 \u2014 3 Consecutive Cycles, 2 Forks & Confirmation-Partition Isolation",
+      "tsa_head_utc": "2026-12-07T05:26:12Z",
+      "tsa_prediction_utc": "2026-12-07T05:26:12Z",
+      "verdict": "PEER_VERIFIED"
+    },
+    {
+      "bundle_bytes": 2066879,
+      "bundle_href": "/crux/bundles/ft3-second-operator-continued.bundle.json",
+      "capsule_id": "ft3-second-operator-continued.crux",
+      "causal_turns_verified": 3,
+      "episode_id": "ft3-second-operator-continued",
+      "er1_receipt_hash": "sha256:e005f546aeb4704d3b5d108933c92341e11a9b2cdea64636d913c04109c7ee2a",
+      "events_preview": [
+        {
+          "command_id": "init-session-main",
+          "command_type": "event",
+          "previous_head": "305a7cf618b0f22b",
+          "request_hash": "e5ece2be25d32f72",
+          "sequence": 1
+        },
+        {
+          "command_id": "init-budget-main",
+          "command_type": "event",
+          "previous_head": "bcc6d6b63298bc90",
+          "request_hash": "ea4d69de13431930",
+          "sequence": 2
+        },
+        {
+          "command_id": "enroll-local-tiny-cpu-v1",
+          "command_type": "event",
+          "previous_head": "004688a5bb68be4b",
+          "request_hash": "84da2a40ae67f162",
+          "sequence": 3
+        },
+        {
+          "command_id": "enroll-catechism-qwen25-7b-l4-v1",
+          "command_type": "event",
+          "previous_head": "cbd4dffb61506df7",
+          "request_hash": "a0ee3e664624fd15",
+          "sequence": 4
+        },
+        {
+          "command_id": "create-inv-reopened-001",
+          "command_type": "event",
+          "previous_head": "3a95c76d90640261",
+          "request_hash": "c54a0f23de07a8b0",
+          "sequence": 5
+        },
+        {
+          "command_id": "focus-inv-reopened-001-f29ea0",
+          "command_type": "event",
+          "previous_head": "a2318520b6768d5a",
+          "request_hash": "7007321490b8a415",
+          "sequence": 6
+        },
+        {
+          "command_id": "accept-plan-inv-reopened-001",
+          "command_type": "event",
+          "previous_head": "53e36bcbccaef1c4",
+          "request_hash": "f85c2ed03c424c02",
+          "sequence": 7
+        },
+        {
+          "command_id": "exec-mode-inv-reopened-001",
+          "command_type": "event",
+          "previous_head": "6ebb260f8e7f2677",
+          "request_hash": "0facbb4129565c73",
+          "sequence": 8
+        },
+        {
+          "command_id": "grant-g-reopened-parent-manifest",
+          "command_type": "event",
+          "previous_head": "a77e73c6f11eed15",
+          "request_hash": "404d88c9a1d224a6",
+          "sequence": 9
+        },
+        {
+          "command_id": "grant-g-reopened-parent-metrics",
+          "command_type": "event",
+          "previous_head": "2063fc54b52174ba",
+          "request_hash": "31ee92a9ff771d89",
+          "sequence": 10
+        },
+        {
+          "command_id": "grant-g-inv-reopened-001-chk-01-checkpoint",
+          "command_type": "event",
+          "previous_head": "2da3f676fe7f15d6",
+          "request_hash": "fbc26540597c30c0",
+          "sequence": 11
+        },
+        {
+          "command_id": "grant-g-inv-reopened-001-chk-01-evaluation-data",
+          "command_type": "event",
+          "previous_head": "80e2725d8d5f028f",
+          "request_hash": "dedf5f7ca350416a",
+          "sequence": 12
+        },
+        {
+          "command_id": "grant-g-inv-reopened-001-chk-01-training-data",
+          "command_type": "event",
+          "previous_head": "7df020b5de6f4080",
+          "request_hash": "17c0b6d93b2a0e8a",
+          "sequence": 13
+        },
+        {
+          "command_id": "grant-g-inv-reopened-001-chk-01-spec",
+          "command_type": "event",
+          "previous_head": "5399057045910aaa",
+          "request_hash": "cbab5f0adaed6ddc",
+          "sequence": 14
+        },
+        {
+          "command_id": "grant-g-inv-reopened-001-chk-01-inst",
+          "command_type": "event",
+          "previous_head": "b1ebe07b465b6ba2",
+          "request_hash": "51ab645b383d93a2",
+          "sequence": 15
+        },
+        {
+          "command_id": "grant-g-inv-reopened-001-chk-01-req",
+          "command_type": "event",
+          "previous_head": "2e0300b0a2015c8c",
+          "request_hash": "74af59714ed21e7d",
+          "sequence": 16
+        },
+        {
+          "command_id": "admit-sc-inv-reopened-001-chk-01",
+          "command_type": "event",
+          "previous_head": "34d3b98415e3dd4a",
+          "request_hash": "1ac80e772af5543c",
+          "sequence": 17
+        },
+        {
+          "command_id": "sub-ex-inv-reopened-001-chk-01",
+          "command_type": "event",
+          "previous_head": "72233900bea4bc50",
+          "request_hash": "59dbbee42e54472d",
+          "sequence": 18
+        },
+        {
+          "command_id": "clm-at-inv-reopened-001-chk-01",
+          "command_type": "event",
+          "previous_head": "cc44bfe5f47a7dd6",
+          "request_hash": "c463d8a6c7d3dcbd",
+          "sequence": 19
+        },
+        {
+          "command_id": "run-at-inv-reopened-001-chk-01",
+          "command_type": "event",
+          "previous_head": "9d942aa1d39a2e36",
+          "request_hash": "b445c2f4ae90f3c9",
+          "sequence": 20
+        },
+        {
+          "command_id": "tinycollect-e6d45880a58698754f129eeec2430a1891d3a0cacf591bf330942ae653deff77",
+          "command_type": "event",
+          "previous_head": "6b9328b7a005508a",
+          "request_hash": "b1865647c4b708e0",
+          "sequence": 21
+        },
+        {
+          "command_id": "grant-g-inv-reopened-001-tch-01-checkpoint",
+          "command_type": "event",
+          "previous_head": "f3dd91be88b60155",
+          "request_hash": "854c0d74e7941fec",
+          "sequence": 22
+        },
+        {
+          "command_id": "grant-g-inv-reopened-001-tch-01-training-data",
+          "command_type": "event",
+          "previous_head": "2105b9ff594e9b33",
+          "request_hash": "a84d75673c0ed9a9",
+          "sequence": 23
+        },
+        {
+          "command_id": "grant-g-inv-reopened-001-tch-01-spec",
+          "command_type": "event",
+          "previous_head": "4a261c481a7ae54c",
+          "request_hash": "98207c6c89e6aed5",
+          "sequence": 24
+        },
+        {
+          "command_id": "grant-g-inv-reopened-001-tch-01-inst",
+          "command_type": "event",
+          "previous_head": "fde8477c1dd39640",
+          "request_hash": "17875cc75ddb2ce5",
+          "sequence": 25
+        },
+        {
+          "command_id": "grant-g-inv-reopened-001-tch-01-req",
+          "command_type": "event",
+          "previous_head": "3bb9903839655ce5",
+          "request_hash": "c2fd10ba5d2a1c2a",
+          "sequence": 26
+        },
+        {
+          "command_id": "admit-sc-inv-reopened-001-tch-01",
+          "command_type": "event",
+          "previous_head": "f2c450b84f63a1c1",
+          "request_hash": "39b75b09823c85a5",
+          "sequence": 27
+        },
+        {
+          "command_id": "sub-ex-inv-reopened-001-tch-01",
+          "command_type": "event",
+          "previous_head": "e1133d9453947d3d",
+          "request_hash": "cf7134052916820a",
+          "sequence": 28
+        },
+        {
+          "command_id": "clm-at-inv-reopened-001-tch-01",
+          "command_type": "event",
+          "previous_head": "f8f48c26310fafc4",
+          "request_hash": "a404e424873a0569",
+          "sequence": 29
+        },
+        {
+          "command_id": "run-at-inv-reopened-001-tch-01",
+          "command_type": "event",
+          "previous_head": "f462769ff2d26c60",
+          "request_hash": "f5086ff0de4678f9",
+          "sequence": 30
+        },
+        {
+          "command_id": "tinycollect-b653908064d9ce85e68466cd290008c8ca60e91eab0ca96d2cd182fd49a3676c",
+          "command_type": "event",
+          "previous_head": "24f13b3f5ae6b838",
+          "request_hash": "9c49b34ec6c1de15",
+          "sequence": 31
+        },
+        {
+          "command_id": "grant-g-inv-reopened-001-chk-02-checkpoint",
+          "command_type": "event",
+          "previous_head": "8e26f61fbcbd39ca",
+          "request_hash": "a435777f0b2774e1",
+          "sequence": 32
+        },
+        {
+          "command_id": "grant-g-inv-reopened-001-chk-02-evaluation-data",
+          "command_type": "event",
+          "previous_head": "b22c40d09b206965",
+          "request_hash": "e4743d88851214e1",
+          "sequence": 33
+        },
+        {
+          "command_id": "grant-g-inv-reopened-001-chk-02-training-data",
+          "command_type": "event",
+          "previous_head": "293664a0d7c7ac13",
+          "request_hash": "539a5297c7e7e939",
+          "sequence": 34
+        },
+        {
+          "command_id": "grant-g-inv-reopened-001-chk-02-spec",
+          "command_type": "event",
+          "previous_head": "be4e9f4d626144d0",
+          "request_hash": "c41748a81598959c",
+          "sequence": 35
+        },
+        {
+          "command_id": "grant-g-inv-reopened-001-chk-02-inst",
+          "command_type": "event",
+          "previous_head": "cf4e133d7ee1fc84",
+          "request_hash": "c0a327dd94c2a5be",
+          "sequence": 36
+        },
+        {
+          "command_id": "grant-g-inv-reopened-001-chk-02-req",
+          "command_type": "event",
+          "previous_head": "86fc9194650b838f",
+          "request_hash": "1ce6bd804fc866ef",
+          "sequence": 37
+        },
+        {
+          "command_id": "admit-sc-inv-reopened-001-chk-02",
+          "command_type": "event",
+          "previous_head": "17b3936b48151b39",
+          "request_hash": "b1004ad38bcdcd96",
+          "sequence": 38
+        },
+        {
+          "command_id": "sub-ex-inv-reopened-001-chk-02",
+          "command_type": "event",
+          "previous_head": "6fbfbdd93ff12f3f",
+          "request_hash": "adff1365a029b52b",
+          "sequence": 39
+        },
+        {
+          "command_id": "clm-at-inv-reopened-001-chk-02",
+          "command_type": "event",
+          "previous_head": "c41f21b3209e982e",
+          "request_hash": "61755acebc308cb4",
+          "sequence": 40
+        },
+        {
+          "command_id": "run-at-inv-reopened-001-chk-02",
+          "command_type": "event",
+          "previous_head": "35964a1171c58535",
+          "request_hash": "63e6958f9e7d0022",
+          "sequence": 41
+        },
+        {
+          "command_id": "tinycollect-6089805e91c0e7f6554f5b50a1c778a9243da72204ef53a6090a8d8d8e03438f",
+          "command_type": "event",
+          "previous_head": "9a2f9dc480b97751",
+          "request_hash": "59154c86f1522fe6",
+          "sequence": 42
+        },
+        {
+          "command_id": "grant-g-adopt-ckpt-child-01-adopted",
+          "command_type": "event",
+          "previous_head": "8560376e5613262a",
+          "request_hash": "5d45d83a15b8d628",
+          "sequence": 43
+        }
+      ],
+      "events_verified": 43,
+      "has_deterministic_floors": false,
+      "headline_finding": "43 authority events verified and continued across clean-room operator handoff in 23.359 s with zero owner constants in capsule.",
+      "kind": "SYSTEM_QUALIFICATION",
+      "ledger_head": "a82af19f2717472a070cbbfa348cbb44707ed278e83cda893c6fc6f9c277fe13",
+      "manifest_sha256": "e16f9501166742d1298914e3e212a3f74b94b6faa55039c02a7c34ea49891abc",
+      "paper": "Paper A (\u00a74)",
+      "question": "Can a second operator in a fresh virtual environment verify an exported .crux capsule offline, reopen its lineage with a new key, and continue the investigation?",
+      "signer_public_key": "5aU9suAHJLpE5UMLaCoNy_u9cqsgCmtEvEzchCjSm08",
+      "slug": "ft3-second-operator-continued",
+      "tar_gz_bytes": 1459383,
+      "tar_gz_href": "/crux/ft3-second-operator-continued.crux.tar.gz",
+      "tar_gz_sha256": "57ec05cfc78278cdd2e413509fb67ffd2f004130b76b351cd674a46147780032",
+      "title": "Acceptance FT-3 \u2014 Clean-Room Second-Operator Reopen & Continuation",
+      "tsa_head_utc": "2026-12-07T05:28:18Z",
+      "tsa_prediction_utc": "2026-12-07T05:28:18Z",
+      "verdict": "PEER_VERIFIED"
+    },
+    {
+      "bundle_bytes": 2033089,
+      "bundle_href": "/crux/bundles/ft1-episode.bundle.json",
+      "capsule_id": "ft1-episode.crux",
+      "causal_turns_verified": 3,
+      "episode_id": "ft1-episode",
+      "er1_receipt_hash": "sha256:5aca9ede50fd93a9521d8742a8584582ca81bd6e4b31f4ab2ae8f4b3de01c04e",
+      "events_preview": [
+        {
+          "command_id": "init-session-main",
+          "command_type": "event",
+          "previous_head": "81dba42222b04d8b",
+          "request_hash": "e5ece2be25d32f72",
+          "sequence": 1
+        },
+        {
+          "command_id": "init-budget-main",
+          "command_type": "event",
+          "previous_head": "27f5319b67d23b69",
+          "request_hash": "ea4d69de13431930",
+          "sequence": 2
+        },
+        {
+          "command_id": "enroll-local-tiny-cpu-v1",
+          "command_type": "event",
+          "previous_head": "6b9ddbcb0d4fa538",
+          "request_hash": "84da2a40ae67f162",
+          "sequence": 3
+        },
+        {
+          "command_id": "enroll-catechism-qwen25-7b-l4-v1",
+          "command_type": "event",
+          "previous_head": "460a7d309173dc7e",
+          "request_hash": "a0ee3e664624fd15",
+          "sequence": 4
+        },
+        {
+          "command_id": "create-inv-001",
+          "command_type": "event",
+          "previous_head": "27aec4ef77fa8c4d",
+          "request_hash": "80f40c2139528a9e",
+          "sequence": 5
+        },
+        {
+          "command_id": "focus-inv-001-e707d7",
+          "command_type": "event",
+          "previous_head": "49c85a69256d8fbd",
+          "request_hash": "ffefdd124b5b3905",
+          "sequence": 6
+        },
+        {
+          "command_id": "accept-plan-inv-001",
+          "command_type": "event",
+          "previous_head": "6b92b1a2bb073235",
+          "request_hash": "1f1a7924be25b54d",
+          "sequence": 7
+        },
+        {
+          "command_id": "exec-mode-inv-001",
+          "command_type": "event",
+          "previous_head": "a72a1a1472860edc",
+          "request_hash": "1113a4d50f734175",
+          "sequence": 8
+        },
+        {
+          "command_id": "grant-g-inv-001-chk-01-checkpoint",
+          "command_type": "event",
+          "previous_head": "731643aa639f3ddd",
+          "request_hash": "b2450ee7a1b6bb7b",
+          "sequence": 9
+        },
+        {
+          "command_id": "grant-g-inv-001-chk-01-evaluation-data",
+          "command_type": "event",
+          "previous_head": "9768212dda101a4d",
+          "request_hash": "1a0d92dcdfd93a6b",
+          "sequence": 10
+        },
+        {
+          "command_id": "grant-g-inv-001-chk-01-training-data",
+          "command_type": "event",
+          "previous_head": "7c9f79b2fe20bd96",
+          "request_hash": "6b0bfaca41cba6a0",
+          "sequence": 11
+        },
+        {
+          "command_id": "grant-g-inv-001-chk-01-spec",
+          "command_type": "event",
+          "previous_head": "c5199f5030533f5b",
+          "request_hash": "4dd4de6be3b472d4",
+          "sequence": 12
+        },
+        {
+          "command_id": "grant-g-inv-001-chk-01-inst",
+          "command_type": "event",
+          "previous_head": "efcb6578a29b5257",
+          "request_hash": "ef08ac02eb5d6d87",
+          "sequence": 13
+        },
+        {
+          "command_id": "grant-g-inv-001-chk-01-req",
+          "command_type": "event",
+          "previous_head": "a67bac724f5a8b39",
+          "request_hash": "b81e876d6ca4d5fe",
+          "sequence": 14
+        },
+        {
+          "command_id": "admit-sc-inv-001-chk-01",
+          "command_type": "event",
+          "previous_head": "25667a9885211b34",
+          "request_hash": "583c9720860df70e",
+          "sequence": 15
+        },
+        {
+          "command_id": "sub-ex-inv-001-chk-01",
+          "command_type": "event",
+          "previous_head": "5188081cf31c8e1c",
+          "request_hash": "f6c453cdef1da4fe",
+          "sequence": 16
+        },
+        {
+          "command_id": "clm-at-inv-001-chk-01",
+          "command_type": "event",
+          "previous_head": "76f3f9e77a9909b0",
+          "request_hash": "6fc05ff70eea12ce",
+          "sequence": 17
+        },
+        {
+          "command_id": "run-at-inv-001-chk-01",
+          "command_type": "event",
+          "previous_head": "a9c966a5959b0a23",
+          "request_hash": "aff036242408cb9e",
+          "sequence": 18
+        },
+        {
+          "command_id": "tinycollect-821fe02affb96039f17a9e8ee4fa5c08cc9266186d2b9426b70f570c3b2f03eb",
+          "command_type": "event",
+          "previous_head": "ab29596cb70a0a97",
+          "request_hash": "a763dee14e43c61e",
+          "sequence": 19
+        },
+        {
+          "command_id": "grant-g-inv-001-tch-01-checkpoint",
+          "command_type": "event",
+          "previous_head": "a7eed86d9ea6441f",
+          "request_hash": "8d7a8fe49cd1fd5a",
+          "sequence": 20
+        },
+        {
+          "command_id": "grant-g-inv-001-tch-01-training-data",
+          "command_type": "event",
+          "previous_head": "1df4f86340d0067d",
+          "request_hash": "d200d0595f50b54a",
+          "sequence": 21
+        },
+        {
+          "command_id": "grant-g-inv-001-tch-01-spec",
+          "command_type": "event",
+          "previous_head": "9aa1c5d9c9eef898",
+          "request_hash": "2fe28604060fa118",
+          "sequence": 22
+        },
+        {
+          "command_id": "grant-g-inv-001-tch-01-inst",
+          "command_type": "event",
+          "previous_head": "773c8a26a9ebdbc5",
+          "request_hash": "e3af355bc328ef50",
+          "sequence": 23
+        },
+        {
+          "command_id": "grant-g-inv-001-tch-01-req",
+          "command_type": "event",
+          "previous_head": "a0d0432050e9fabc",
+          "request_hash": "ce98cc89b7e2a9a1",
+          "sequence": 24
+        },
+        {
+          "command_id": "admit-sc-inv-001-tch-01",
+          "command_type": "event",
+          "previous_head": "53278b731fde947c",
+          "request_hash": "3d0f8df6aee5a4c3",
+          "sequence": 25
+        },
+        {
+          "command_id": "sub-ex-inv-001-tch-01",
+          "command_type": "event",
+          "previous_head": "dc571e21eb33ecd8",
+          "request_hash": "c5edd8992c9d4f4f",
+          "sequence": 26
+        },
+        {
+          "command_id": "clm-at-inv-001-tch-01",
+          "command_type": "event",
+          "previous_head": "1cee03296ef2f87e",
+          "request_hash": "c7289c12d74b3fb1",
+          "sequence": 27
+        },
+        {
+          "command_id": "run-at-inv-001-tch-01",
+          "command_type": "event",
+          "previous_head": "72f4ed52baa5b266",
+          "request_hash": "e9b507ff237ae498",
+          "sequence": 28
+        },
+        {
+          "command_id": "tinycollect-ccad1262f8aa6f6317e20bee82b45fe495870ff8bc95d7f01ac0bfe960022fa7",
+          "command_type": "event",
+          "previous_head": "d439af1b129e5799",
+          "request_hash": "aafe5a2e7002c50e",
+          "sequence": 29
+        },
+        {
+          "command_id": "grant-g-inv-001-chk-02-checkpoint",
+          "command_type": "event",
+          "previous_head": "46f266ae4e7ee941",
+          "request_hash": "a81955feaa3022ed",
+          "sequence": 30
+        },
+        {
+          "command_id": "grant-g-inv-001-chk-02-evaluation-data",
+          "command_type": "event",
+          "previous_head": "de741dd3a7419064",
+          "request_hash": "791bd7796d5fef06",
+          "sequence": 31
+        },
+        {
+          "command_id": "grant-g-inv-001-chk-02-training-data",
+          "command_type": "event",
+          "previous_head": "f02df6e5e1afbbfb",
+          "request_hash": "71abb3248e082caf",
+          "sequence": 32
+        },
+        {
+          "command_id": "grant-g-inv-001-chk-02-spec",
+          "command_type": "event",
+          "previous_head": "f2ea75c60ca840af",
+          "request_hash": "b28e503ebfbc54f7",
+          "sequence": 33
+        },
+        {
+          "command_id": "grant-g-inv-001-chk-02-inst",
+          "command_type": "event",
+          "previous_head": "0480ffd443e09d76",
+          "request_hash": "438c165bd80f972f",
+          "sequence": 34
+        },
+        {
+          "command_id": "grant-g-inv-001-chk-02-req",
+          "command_type": "event",
+          "previous_head": "318e755f2fb63102",
+          "request_hash": "cbf674a261bf9292",
+          "sequence": 35
+        },
+        {
+          "command_id": "admit-sc-inv-001-chk-02",
+          "command_type": "event",
+          "previous_head": "6fec9572923e931b",
+          "request_hash": "457aab55640836d3",
+          "sequence": 36
+        },
+        {
+          "command_id": "sub-ex-inv-001-chk-02",
+          "command_type": "event",
+          "previous_head": "0913c42213eb2ae1",
+          "request_hash": "32728b82e1768841",
+          "sequence": 37
+        },
+        {
+          "command_id": "clm-at-inv-001-chk-02",
+          "command_type": "event",
+          "previous_head": "980d200708d08597",
+          "request_hash": "b6598f79e6567170",
+          "sequence": 38
+        },
+        {
+          "command_id": "run-at-inv-001-chk-02",
+          "command_type": "event",
+          "previous_head": "c32aa542b0b817ae",
+          "request_hash": "7f8a778f7796af0e",
+          "sequence": 39
+        },
+        {
+          "command_id": "tinycollect-c555f9dbeac7b42aafd077c64fcf170e0712c6a3e743b13371f73beb4a608a22",
+          "command_type": "event",
+          "previous_head": "2d0fe7edf6100b3c",
+          "request_hash": "0d14e54a5008ce38",
+          "sequence": 40
+        },
+        {
+          "command_id": "grant-g-adopt-ckpt-child-01-adopted",
+          "command_type": "event",
+          "previous_head": "1a3a888c8ce3ab54",
+          "request_hash": "a5f9b97c0259bfd7",
+          "sequence": 41
+        }
+      ],
+      "events_verified": 41,
+      "has_deterministic_floors": false,
+      "headline_finding": "Completed end-to-end across 41 authority events and 3 causal turns in 12.461 seconds ($0.00 compute).",
+      "kind": "SYSTEM_QUALIFICATION",
+      "ledger_head": "7f808cba1bfe9476957c6b2a66fc93afee425517f8f71dbd4b26cb0d3637309f",
+      "manifest_sha256": "db2e6e7c405b84bccff90edf86979b27a89a2dd873efb63d2bba87436c9e054f",
+      "paper": "Paper A (\u00a74)",
+      "question": "Can a local zero-idle workspace open an investigation, evaluate dev/confirmation partitions, train, adopt, and export an offline-verifiable .crux capsule in under 60 seconds?",
+      "signer_public_key": "bgIivHmkH59ULMEfLysnhLarkbzdzx3KMd3xg2rk-mI",
+      "slug": "ft1-episode",
+      "tar_gz_bytes": 1443099,
+      "tar_gz_href": "/crux/ft1-episode.crux.tar.gz",
+      "tar_gz_sha256": "7b66b4fb07979a540c750e5c24e4037292fc979a8b759a85636c0115a160ca99",
+      "title": "Acceptance FT-1 \u2014 Clean-Room Local Research Loop",
+      "tsa_head_utc": "2026-12-07T05:25:32Z",
+      "tsa_prediction_utc": "2026-12-07T05:25:31Z",
+      "verdict": "PEER_VERIFIED"
+    }
+  ],
+  "mapped_cliff_count": 2,
+  "peer_verified_count": 11,
+  "schema": "collexiv.public-registry/v1"
+}
