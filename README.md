@@ -1,28 +1,57 @@
 # collexiv-capsules
 
-Peer-verified `.crux` (`CANON_VERSION = 2`) scientific episode capsules, forensic audits, dual-key `.collision.crux` contracts, and zero-axiom `Lean 4` mathematical discovery certificates, mirrored at https://collexiv.org and https://cruxia.ai/collexiv/.
+**Peer-verified `.crux` (`CANON_VERSION = 2`) scientific capsules, GPU forensics, formal `Lean 4` certificates, and `250` mountable OSS repository brains — verifiable offline in milliseconds.**
 
-## Contents
+[![License: Apache 2.0](https://img.shields.io/badge/License-Apache_2.0-111111?style=flat-square)](LICENSE)
+[![Format: .crux v2](https://img.shields.io/badge/Format-.crux_v2-EB0F10?style=flat-square)](https://cruxfile.org/)
+[![Registry: collexiv.org](https://img.shields.io/badge/Registry-collexiv.org-111111?style=flat-square)](https://collexiv.org/)
 
-- `capsules/` — Core `11 / 11` `PEER_VERIFIED` foundational `.crux` episode capsules (including `2` first-class `MAPPED CLIFF` negative-result boundaries).
-- `studies/` — `24 / 24` prospective Sigstore `Rekor` (`Attempt 1 of 1`) `.crux.tar.gz` study capsules spanning:
-  - **Six Orthogonal Scientific & Systems Frontiers (`Waves O1–O6`):** `reactor-quantum-ldpc-codes.crux.tar.gz` (`Rekor #4299563318`, degree-6 `[[30, 4, 6]]` CSS Quantum LDPC code, `kd^2/n = 4.80x` planar surface code, `135.1x` `H100` logical error suppression), `reactor-bilinear-tensor-rank.crux.tar.gz` (`Rekor #4299709758`, `100 -> 61` exact `BigInt` multiplications including Rank-8 Quaternions & Laderman `23`-mult `3x3` matrix multiplication + `0.7298 ms` `H100` Triton 2-qubit gate kernel = `43.91x` vs `torch.compile`), `reactor-cegis-superoptimizer.crux.tar.gz` (`Rekor #4299573865`, `Z3` `2^128` `UNSAT` superoptimizer compressing `1,162 -> 106` ALU ops, `6`-op `simdjson` = `17.25x` vs `GCC -O3`, `14`-op ZK Goldilocks = `1.47x` vs `GCC -O3`), `reactor-blind-physics-discovery.crux.tar.gz` (`Rekor #4299583499`, active interventional physical-law & sensor-deconfounding discovery recovering `4/4` governing ODEs at `68,009x` lower OOD error than `SINDy`), `reactor-consensus-lease.crux.tar.gz` & `reactor-distributed-consensus.crux.tar.gz` (`Rekor #4299626708` & `#4299596797`, `4*delta` drift-guarded `0-RTT` quorum leases cutting Geo-WAN latency `41.20 -> 7.20 ms` = `5.72x` with `0/250` Jepsen linearizability violations), and `reactor-crypto-bitsliced-sbox.crux.tar.gz` (`Rekor #4299748651`, `12-AND` bijective bitsliced 8-bit S-box with `0` fixed/anti-fixed points, `DDT delta = 12 < 16`, `BCT = 24 < 32`, `min ANF degree = 6`).
-  - **12-Family Global Diversity Scaling on H100 Silicon & Erdős 1955 Overlap:** `reactor-12model-pantheon.crux.tar.gz` (`Rekor #4298532524`, 12 independent global model families collaborating over one shared `.crux` ledger on `[16384, 16384 -> 8192]` `bf16` Fused Residual + RMSNorm + Softcapped SwiGLU across 14 FP64 gates — reaching `0.6270–0.6282 ms`, `2,991–2,997 GB/s`, `89.3%–89.5%` H100 HBM3 roofline, `2.82x` vs `torch.compile`, `12.71x` vs PyTorch Eager, with `xAI Grok 4.7` and `Alibaba Qwen4 Max` outperforming the 4-Family Regional Core `0.6401 ms`, and `NVIDIA Nemotron-3 Ultra 550B` + 12-Family beating 1-Family `0.38092940 < 0.38094117` on Erdős 1955 Overlap).
-  - **All-Time Tao–AlphaEvolve World Record #1 (`Problem 4: Signed Third Autocorrelation Inequality`):** `reactor-overnight-math-records.crux.tar.gz` (`Rekor #4295130092`, `1.455237323323457 < 1.46876204` `B.3'` & `< 1.45564280` `B.3`) and `reactor-world-record-blitz.crux.tar.gz` (`Rekor #4296345603`, compact `M = 254 / 256` zero-axiom `Lean 4` certificates `1.459188581` & `1.460725492`).
-  - **All-Time Tao–AlphaEvolve World Record #2 (`Problem 30: Terence Tao's 4-Slope Arithmetic Kakeya Conjecture`):** `reactor-kakeya-ring-records.crux.tar.gz` (`Rekor #4296651346`, `1.674733891439067 > 1.668` via a 24-atom 2-adic parity sublattice `(X, Y) = (2U, V)`, plus a 15-atom logarithm-free zero-axiom `Lean 4` proof `> 1673/1000 = 1.673 > 1.668`).
-  - **Paul Erdős's 1955 Minimum Overlap Problem & Sidon First Autocorrelation `C_1` (`Problems 5 & 2`):** `reactor-erdos-sidon-records.crux.tar.gz` (`Rekor #4297269696`, `Sidon C_1 <= 1.509491647 < 1.50992` zero-axiom `Lean 4`) -> `reactor-erdos-asymmetric.crux.tar.gz` (`Rekor #4297872361`, causal retraction of symmetric `cos(2*pi*t)` initialization reaching `0.380885220 < 0.380924` AlphaEvolve at `M = 512` and `0.380887608 < 0.380924` in `M = 256` zero-axiom `Lean 4`) -> `reactor-erdos-alltime.crux.tar.gz` (`Rekor #4298424734`, 6-Model Shared `.crux` reaching `0.380892951 < 0.380924` vs Solo `0.380908605`).
-  - **Difference Bases & Second Autocorrelation `C_2` (`Problems 7 & 3`):** `reactor-discrete-combinatorics-deep.crux.tar.gz` (`Rekor #4296086395`, `216^2 / 17667 = 2.64085583 < 2.65715212` Golay 1972 in zero-axiom `Lean 4`) and `reactor-math-discovery.crux.tar.gz` (`Rekor #4293834993`, `C_2 >= 0.91629123` at `M = 160` in zero-axiom `Lean 4`).
-  - **NVIDIA H100 Roofline Triton Kernels & Live Production Kernel Forensics:** `reactor-h100-kernel.crux.tar.gz` (`Rekor #4293832470`, `0.4082 ms`, `3,052 GB/s`, `91.1%` HBM3), `reactor-h100-gqa-decode.crux.tar.gz` (`Rekor #4295253440`, `0.3878 ms`, `2,769 GB/s`, `7.67x` vs `torch.compile`, `150.8x` vs PyTorch Eager), and `forensic-production-kernels.crux.tar.gz` (`Rekor #4295889996`, `4 CRITICAL` live-on-`HEAD` silent training-corruption bugs in `linkedin/Liger-Kernel@48edc700`).
-  - **Belief Routing, Verifiable-Sandbox GRPO Scaling & Wild Forensics:** `exp-p2c-router-v2.crux.tar.gz` (`Rekor #4288545616`), `exp-p4-grpo-scaling.crux.tar.gz` (`Rekor #4288609311`), `exp-p5-discovery-grpo.crux.tar.gz` (`Rekor #4295966312`), `arena1-living-memory.crux.tar.gz` (`Rekor #4288959816`), and `arena2-wild-forensics.crux.tar.gz` (`Rekor #4288783135`).
-- `formal/` — Formal `Lean 4` (`0 sorry`) proof modules (`AutocorrelationCertificate.lean`, `OvernightWorldRecords.lean`, `OrthogonalFrontiers.lean`) certifying twenty discovery theorems across combinatorics, `[[30, 4, 6]]` quantum LDPC codes, Laderman's `23`-multiplication `3x3` matrix tensor & Rank-8 Hamilton quaternions, Goldilocks `2^128` ZK canonical reduction, `6`-op `simdjson` escape parity, `4*delta` distributed consensus leases, and `12-AND` cryptographic S-boxes.
-- `forensics/` & `collisions/` — Live open-source evaluation-harness `retract_instrument` capsules and twelve dual-key `.collision.crux` literature-dispute contracts.
+Mirrored at [collexiv.org](https://collexiv.org/) and [cruxia.ai/collexiv/](https://cruxia.ai/collexiv/). Every archive carries Ed25519 signatures, DigiCert RSA-4096 RFC-3161 timestamps (or pinned registry manifests for repo brains), and Linux Foundation Sigstore Rekor inclusion proofs verified with network sockets blocked.
 
-## Verify Offline
+---
+
+## Verify Offline in 30 Seconds (`0` Accounts · `0` Telemetry)
 
 ```bash
+# 1. Pull and verify a foundational episode capsule with sockets blocked
 uvx --from onesesh 1sesh pull ./capsules/exp-p2.crux.tar.gz
 uvx --from onesesh 1sesh verify .1sesh/capsules/exp-p2.crux --require-tsa
 
-mkdir -p /tmp/crux-check && tar -xzf ./studies/reactor-erdos-asymmetric.crux.tar.gz -C /tmp/crux-check
-uvx --from onesesh 1sesh verify /tmp/crux-check/reactor-erdos-asymmetric.crux --require-tsa --require-rekor
+# 2. Verify a Sigstore Rekor-anchored study archive directly
+uvx --from onesesh 1sesh verify ./studies/reactor-erdos-asymmetric.crux.tar.gz --require-tsa --require-rekor
+
+# 3. Verify any capsule in your browser (zero upload, WebCrypto)
+#    -> https://cruxfile.org/  or  https://cruxia.ai/verify/
 ```
+
+---
+
+## Repository Contents
+
+| Directory | Verified Scope | Highlights & Exact Anchors |
+| :--- | :--- | :--- |
+| **`capsules/`** | `11 / 11` `PEER_VERIFIED` foundational episodes | Core causal-memory, hybrid-router, and continuity episodes (including `2` first-class `MAPPED CLIFF` negative-result boundaries; full table in [`REGISTRY_DOSSIER.md`](REGISTRY_DOSSIER.md)). |
+| **`studies/`** | `24 / 24` prospective Rekor-anchored study capsules | Surpassing DeepMind *AlphaEvolve* (2025) baselines, `H100` roofline Triton kernels, `6` orthogonal science/systems frontiers (`Waves O1–O6`), and `12`-family diversity scaling (details below). |
+| **`repos/`** | `250` mountable OSS repository brains | Pre-compiled `~22 KiB` `.crux` v2 decision/retraction timelines (`vLLM`, `PyTorch`, `Transformers`, `PEFT`, `TRL`, `SGLang`, `Modal`, `MCP SDKs`, `uv`, `ruff`) ready for `1sesh mcp`. |
+| **`formal/`** | Zero-`sorry` `Lean 4` proof modules | Machine-checked theorems (`AutocorrelationCertificate.lean`, `OvernightWorldRecords.lean`, `OrthogonalFrontiers.lean`) across combinatorics, `[[30, 4, 6]]` qLDPC codes, Laderman `23`-mult `3×3` tensor, Goldilocks `2^128` ZK reduction, `6`-op `simdjson` escape parity, `4δ` consensus leases, and `12-AND` S-boxes. *(Full `127`-theorem archive mirrored on [cruxia.ai](https://cruxia.ai/research/).)* |
+| **`forensics/` & `collisions/`** | `4` wild-forensics + `12` arXiv `.collision.crux` contracts | Live evaluation-harness `retract_instrument` capsules (`camel`, `qwen-agent`, `smolagents`) and `12` bounded `N = 4–20` cross-paper dispute probes (`23` distinct papers, `2023–2026`). |
+
+---
+
+## Verified Study Capsule Ledger (`studies/`)
+
+| Frontier | Capsule & Sigstore Rekor Anchor | Verified Result & Honest Scope Fence |
+| :--- | :--- | :--- |
+| **Signed 3rd Autocorrelation (`Problem 4`)** | `reactor-overnight-math-records.crux.tar.gz` (`#4295130092`)<br>`reactor-world-record-blitz.crux.tar.gz` (`#4296345603`) | `1.455237323323457` surpassing DeepMind *AlphaEvolve* (2025) `B.3'` (`1.46876204`) and `B.3` (`1.45564280`), plus compact `M = 254 / 256` zero-axiom `Lean 4` certificates (`1.459188581`, `1.460725492`). |
+| **4-Slope Arithmetic Kakeya (`Problem 30`)** | `reactor-kakeya-ring-records.crux.tar.gz` (`#4297005558`) | Quantized `1.674733790` (continuous `FP64` `1.674733891`) surpassing DeepMind *AlphaEvolve* (2025) `1.668` via a 24-atom 2-adic parity sublattice, plus a 15-atom log-free `Lean 4` proof (`> 1673/1000`). |
+| **Erdős 1955 Overlap & Sidon `C_1` (`Problems 5 & 2`)** | `reactor-erdos-sidon-records.crux.tar.gz` (`#4297269696`)<br>`reactor-erdos-asymmetric.crux.tar.gz` (`#4297872361`)<br>`reactor-erdos-alltime.crux.tar.gz` (`#4298424734`) | `Sidon C_1 <= 1.509491647 < 1.50992` (`Lean 4`); asymmetric overlap `0.380885220 < 0.380924` (*AlphaEvolve* 2025) at `M = 512` and `0.380887608` at `M = 256` (`Lean 4`). |
+| **Difference Bases & `C_2` (`Problems 7 & 3`)** | `reactor-discrete-combinatorics-deep.crux.tar.gz` (`#4296086395`)<br>`reactor-math-discovery.crux.tar.gz` (`#4293834993`) | `216² / 17667 = 2.64085583 < 2.65715212` (Golay 1972, `Lean 4`) and `C_2 >= 0.91629123` at `M = 160` (`Lean 4`). |
+| **NVIDIA `H100` Roofline Kernels & Live Forensics** | `reactor-h100-kernel.crux.tar.gz` (`#4293832470`)<br>`reactor-h100-gqa-decode.crux.tar.gz` (`#4295253440`)<br>`reactor-12model-pantheon.crux.tar.gz` (`#4298532524`)<br>`forensic-production-kernels.crux.tar.gz` (`#4295889996`) | `91.1%` HBM3 `152K` Softcap CE (`0.4082 ms`), `82.7%` HBM3 `16K` GQA (`0.3878 ms`, `7.67×` vs. `torch.compile`), `89.5%` HBM3 Fused SwiGLU (`0.6270 ms`), and `4` open upstream PRs on `linkedin/Liger-Kernel` (`#1803–#1806`). |
+| **Six Orthogonal Frontiers (`Waves O1–O6`)** | `reactor-quantum-ldpc-codes` (`#4299563318`), `reactor-bilinear-tensor-rank` (`#4299709758`), `reactor-cegis-superoptimizer` (`#4299573865`), `reactor-blind-physics-discovery` (`#4299583499`), `reactor-consensus-lease` (`#4299626708`), `reactor-crypto-bitsliced-sbox` (`#4299748651`) | `[[30, 4, 6]]` CSS qLDPC (`174,436` weight-`<=5` errors verified), Laderman `23`-mult `3×3` + Rank-8 quaternions, `Z3` `17.25×` `simdjson` & `1.47×` Goldilocks vs. `GCC -O3`, `4 / 4` blind ODEs, `5.72×` Geo-WAN lease latency (`0 / 250` Jepsen violations), and `12-AND` bijective S-box (`DDT=12`, `BCT=24`). |
+| **Belief Routing, GRPO & Wild Forensics** | `exp-p2c-router-v2` (`#4288545616`), `exp-p4-grpo-scaling` (`#4288609311`), `exp-p5-discovery-grpo` (`#4295966312`), `arena1-living-memory` (`#4288959816`), `arena2-wild-forensics` (`#4289500951`) | Hybrid causal query routing, verifiable-sandbox GRPO scaling, and wild evaluation-harness forensics verified under CI Gates `C1–C6`. |
+
+---
+
+**Cruxia-Labs Ecosystem:** [`cruxia`](https://github.com/Cruxia-Labs/cruxia) · [`onesesh`](https://github.com/Cruxia-Labs/onesesh) · [`er1-spec`](https://github.com/Cruxia-Labs/er1-spec) · [`sagrada-linter`](https://github.com/Cruxia-Labs/sagrada-linter) · [`sagrada-distill`](https://github.com/Cruxia-Labs/sagrada-distill) · [`sagrada-mcp`](https://github.com/Cruxia-Labs/sagrada-mcp) · [`campanile`](https://github.com/Cruxia-Labs/campanile) · [`buto`](https://github.com/Cruxia-Labs/buto)
+
+Licensed under **Apache-2.0**.

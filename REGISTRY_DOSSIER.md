@@ -1,9 +1,8 @@
-# Collexiv Local Peer-Verification Registry (`cruxfile.org` Staged Prototype)
+# Collexiv Foundational Episode Verification Ledger (`capsules/`)
 
-- **Total Admitted `.crux` Capsules:** `11`
-- **`PEER_VERIFIED`:** `11`
+- **Core Foundational `.crux` Episodes (`capsules/`):** `11 / 11` `PEER_VERIFIED` *(supplemented by `24 / 24` Sigstore Rekor-anchored frontier studies in `studies/`, `250` OSS repository brains in `repos/`, `4` wild forensics capsules in `forensics/`, and `12` arXiv collision probes in `collisions/`)*
 - **`NEEDS_REASSESSMENT` (Upstream Instrument Retraction Cascade):** `0`
-- **Verification Posture:** 100% Socket-Blocked Offline (`CANON_VERSION = 2`, `onesesh.rust.event.v1\0`, `ER1` Ed25519, DigiCert RFC-3161 `VERIFIED_TSA`, `HONESTY.md` Floor & `mind/`-Exclusion Law, Zero-PII/Secret Hygiene).
+- **Verification Posture:** `100%` Socket-Blocked Offline (`CANON_VERSION = 2`, `onesesh.rust.event.v1\0`, `ER1` Ed25519, DigiCert RSA-4096 RFC-3161 `VERIFIED_TSA`, `HONESTY.md` Floor & `mind/`-Exclusion Law, Zero-PII/Secret Hygiene).
 
 | Capsule | Episode ID | Verdict | Events | Causal Turns | `manifest.json` SHA-256 | TSA Head (`UTC`) | Floors Disclosed |
 |---|---|---|---:|---:|---|---|---|
