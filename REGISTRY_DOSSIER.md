@@ -1,6 +1,6 @@
 # Collexiv Foundational Episode Verification Ledger (`capsules/`)
 
-- **Core Foundational `.crux` Episodes (`capsules/`):** `11 / 11` `PEER_VERIFIED`. Additional directories contain `24` Sigstore Rekor-anchored studies in `studies/`, `250` repository timelines in `repos/`, `4` harness audits in `forensics/`, and `12` paper comparisons in `collisions/`.
+- **Core Foundational `.crux` Episodes (`capsules/`):** `11 / 11` `PEER_VERIFIED`. Additional directories contain `24` Sigstore Rekor-anchored studies in `studies/`, `270` repository timelines in `repos/`, `4` harness audits in `forensics/`, and `12` paper comparisons in `collisions/`.
 - **`NEEDS_REASSESSMENT` (Upstream Instrument Retraction Cascade):** `0`
 - **Verification Posture:** `100%` socket-blocked offline verification (`.crux` v2 canonical JSON, `onesesh.rust.event.v1\0` hash chain, `ER1` Ed25519 signatures, DigiCert RSA-4096 RFC-3161 `VERIFIED_TSA`, and `HONESTY.md` `mind/`-exclusion check).
 

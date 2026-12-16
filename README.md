@@ -4,7 +4,7 @@
 [![Format: .crux v2](https://img.shields.io/badge/Format-.crux_v2-EB0F10?style=flat-square)](https://cruxfile.org/)
 [![Registry: collexiv.org](https://img.shields.io/badge/Registry-collexiv.org-111111?style=flat-square)](https://collexiv.org/)
 
-Signed `.crux` study archives, `Lean 4` proof modules, and 250 pre-compiled git-history capsules for open-source repositories, mirrored at [collexiv.org](https://collexiv.org/).
+Signed `.crux` study archives, `Lean 4` proof modules, and 270 pre-compiled git-history capsules for open-source repositories, mirrored at [collexiv.org](https://collexiv.org/).
 
 Every study archive carries an Ed25519 signature, a DigiCert RSA-4096 RFC-3161 timestamp, and a Sigstore Rekor inclusion proof so you can verify it offline with network sockets disabled.
 
@@ -27,7 +27,7 @@ uvx --from onesesh 1sesh verify ./studies/reactor-erdos-asymmetric.crux.tar.gz -
 | :--- | :--- | :--- |
 | **`capsules/`** | 11 foundational `.crux` episodes | Causal-memory and router experiments, including 2 documented negative-result (`MAPPED CLIFF`) episodes; full index in [`REGISTRY_DOSSIER.md`](REGISTRY_DOSSIER.md). |
 | **`studies/`** | 24 Rekor-anchored study archives | Combinatorics bounds, `H100` Triton kernel benchmarks, Z3 bit-vector equivalence certificates, and negative holdouts (table below). |
-| **`repos/`** | 250 OSS repository timelines | Compact (`~22 KiB`) `.crux` decision and retraction histories (`vLLM`, `PyTorch`, `Transformers`, `PEFT`, `TRL`, `SGLang`, `Modal`, `uv`, `ruff`) mountable via `1sesh mcp`. |
+| **`repos/`** | 270 OSS repository timelines | Compact (`~22 KiB`) `.crux` decision and retraction histories (`vLLM`, `PyTorch`, `TorchAO`, `FlashAttention`, `Triton`, `FlashInfer`, `MLX`, `Liger-Kernel`, `Unsloth`, `gsplat`, `SGLang`, `Modal`, `uv`, `ruff`) mountable via `1sesh mcp`. |
 | **`formal/`** | `Lean 4` proof source files | Machine-checked proofs (`0` `sorry`) covering autocorrelation, Erdős/Sidon bounds, 4-slope Kakeya, `[[30, 4, 6]]` quantum LDPC distance, and `12-AND` S-boxes. |
 | **`forensics/` & `collisions/`** | 4 harness audits + 12 paper comparisons | Evaluation-harness defect capsules (`camel`, `qwen-agent`, `smolagents`) and 12 small-`N` cross-paper reproduction checks. |
 
